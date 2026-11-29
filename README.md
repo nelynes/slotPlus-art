@@ -44,7 +44,7 @@ art.
 
 Once a day the harvest workflow runs `tools/harvest.py`, which asks
 [ScreenScraper](https://www.screenscraper.fr/) for the label and logo of every dump libretro's
-No-Intro databases list for the WonderSwan, Lynx, Game Gear, NeoGeo Pocket, TurboGrafx-16, NES,
+No-Intro databases list for the WonderSwan, Lynx, Game Gear, NeoGeo Pocket, TurboGrafx-16, Pokémon mini, NES,
 Master System and Nintendo DS. It spends a share of the day's quota, commits what it found and publishes the set; the
 next day's run carries on. Art already in the set is never replaced, and a dump ScreenScraper has nothing for is
 asked about again a month later. Scans are shrunk to 600 pixels on their longest side.

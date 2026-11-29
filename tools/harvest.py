@@ -52,6 +52,8 @@ SYSTEMS = [
     ('NGP', 'SNK - Neo Geo Pocket', ['neogeopocket', 'ngp']),
     ('NGP', 'SNK - Neo Geo Pocket Color', ['neogeopocketcolor', 'ngpc']),
     ('TG16', 'NEC - PC Engine - TurboGrafx 16', ['pcengine', 'turbografx16', 'pcenginetg16']),
+    # ScreenScraper writes it "Pokémon mini", which plain() makes "pokmonmini".
+    ('PokeMini', 'Nintendo - Pokemon Mini', ['pokemini', 'pokemonmini', 'pokmonmini']),
     # For EverFront (github.com/nelynes/everfront), which shelves both. Ahead of the DS, whose
     # 7,500 dumps take weeks of quota, so they aren't queued behind it.
     ('NES', 'Nintendo - Nintendo Entertainment System', ['nes', 'nintendoentertainmentsystem']),
@@ -62,7 +64,7 @@ SYSTEMS = [
     ('GB', 'Nintendo - Game Boy', ['gameboy', 'gb']),
     ('GBC', 'Nintendo - Game Boy Color', ['gameboycolor', 'gbc']),
 ]
-DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SMS', 'NDS')
+DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'PokeMini', 'NES', 'SMS', 'NDS')
 
 MEDIA = ('support-texture', 'wheel')
 # A label is shown a couple of hundred pixels wide; this keeps detail for a 2x export without
