@@ -41,6 +41,7 @@ DATABASES = {
     'GG': ['Sega - Game Gear'],
     'NGP': ['SNK - Neo Geo Pocket', 'SNK - Neo Geo Pocket Color'],
     'TG16': ['NEC - PC Engine - TurboGrafx 16'],
+    'PokeMini': ['Nintendo - Pokemon Mini'],
     'NDS': ['Nintendo - Nintendo DS'],
     'NES': ['Nintendo - Nintendo Entertainment System'],
     'SMS': ['Sega - Master System - Mark III'],
