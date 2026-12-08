@@ -19609,7 +19609,8 @@
   "support-texture": "NES/support-texture/2A400D22.png"
  },
  "2A44C7B1": {
-  "wheel": "NDS/wheel/2A44C7B1.png"
+  "wheel": "NDS/wheel/2A44C7B1.png",
+  "support-texture": "NDS/support-texture/2A44C7B1.png"
  },
  "2A458B9C": {
   "support-texture": "NES/support-texture/2A458B9C.png",
@@ -24689,6 +24690,9 @@
  },
  "34D89A96": {
   "wheel": "NDS/wheel/34D89A96.png"
+ },
+ "34D94028": {
+  "support-texture": "NDS/support-texture/34D94028.png"
  },
  "34DB6F6B": {
   "support-texture": "NES/support-texture/34DB6F6B.png",
@@ -36375,7 +36379,8 @@
   "support-texture": "NES/support-texture/4E53DFC4.png"
  },
  "4E53E592": {
-  "wheel": "NDS/wheel/4E53E592.png"
+  "wheel": "NDS/wheel/4E53E592.png",
+  "support-texture": "NDS/support-texture/4E53E592.png"
  },
  "4E5BFA90": {
   "support-texture": "GBA/support-texture/4E5BFA90.png",
@@ -51113,7 +51118,8 @@
   "wheel": "NES/wheel/6D1E1743.png"
  },
  "6D1EB967": {
-  "wheel": "NDS/wheel/6D1EB967.png"
+  "wheel": "NDS/wheel/6D1EB967.png",
+  "support-texture": "NDS/support-texture/6D1EB967.png"
  },
  "6D1F713A": {
   "support-texture": "NDS/support-texture/6D1F713A.png",
@@ -61426,7 +61432,8 @@
   }
  },
  "8322BBE8": {
-  "support-texture": "NDS/support-texture/8322BBE8.png"
+  "support-texture": "NDS/support-texture/8322BBE8.png",
+  "wheel": "NDS/wheel/8322BBE8.png"
  },
  "83247308": {
   "support-texture": "GB/support-texture/83247308.png",
@@ -96487,7 +96494,8 @@
   }
  },
  "CE32F161": {
-  "wheel": "NDS/wheel/CE32F161.png"
+  "wheel": "NDS/wheel/CE32F161.png",
+  "support-texture": "NDS/support-texture/CE32F161.png"
  },
  "CE34CCA4": {
   "support-texture": "GB/support-texture/CE34CCA4.png",
