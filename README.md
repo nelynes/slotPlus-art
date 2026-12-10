@@ -13,7 +13,7 @@ The set is laid out the way slot's own art set is:
 - `index.json`: each rom checksum, upper case hex, with the files the set has for it.
 
 `<platform>` is the card folder slotPlus files the game under: `GBA`, `GB`, `GBC`, `WS`, `Lynx`,
-`GG`, `NGP`, `TG16`, `NDS`, `NES` or `SNES`, plus `SMS` (Master System) for EverFront. An NES game is
+`GG`, `NGP`, `TG16` or `NDS`, plus `NES` and `SNES` (harvested, not yet published) and `SMS` (Master System) for EverFront. An NES game is
 filed under the checksum of its dump with the 16-byte iNES header, as roms are kept on a card. A
 file is named by checksum rather than by game, so it reaches every
 copy of the game, whatever the rom is called on someone's card.
