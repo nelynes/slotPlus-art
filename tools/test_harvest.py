@@ -33,6 +33,8 @@ LISTED = [
     {'id': '3', 'noms': {'nom_eu': 'NES', 'nom_jp': 'Famicom', 'nom_retropie': 'nes'}},
     {'id': '107', 'noms': {'nom_eu': 'Famicom Disk System', 'nom_retropie': 'fds'}},
     {'id': '2', 'noms': {'nom_eu': 'Master System', 'nom_jp': 'Mark III', 'nom_retropie': 'mastersystem'}},
+    {'id': '4', 'noms': {'nom_eu': 'Super Nintendo', 'nom_jp': 'Super Famicom', 'nom_retropie': 'snes'}},
+    {'id': '105', 'noms': {'nom_eu': 'Satellaview', 'nom_retropie': 'satellaview'}},
 ]
 
 
@@ -44,6 +46,7 @@ class ResolveIds(unittest.TestCase):
             'Sega - Game Gear': 21, 'SNK - Neo Geo Pocket': 25, 'SNK - Neo Geo Pocket Color': 82,
             'NEC - PC Engine - TurboGrafx 16': 31, 'Nintendo - Nintendo DS': 15,
             'Nintendo - Nintendo Entertainment System': 3, 'Sega - Master System - Mark III': 2,
+            'Nintendo - Super Nintendo Entertainment System': 4,
         })
 
     def test_a_system_with_no_matching_name_stops_the_run(self):

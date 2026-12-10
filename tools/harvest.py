@@ -55,6 +55,9 @@ SYSTEMS = [
     # For EverFront (github.com/nelynes/everfront), which shelves both. Ahead of the DS, whose
     # 7,500 dumps take weeks of quota, so they aren't queued behind it.
     ('NES', 'Nintendo - Nintendo Entertainment System', ['nes', 'nintendoentertainmentsystem']),
+    # For the GKD 350H Ultra build, whose near-square screen suits the SNES. Also ahead of the DS.
+    # No-Intro's SNES dumps carry no copier header, so a game is filed under its headerless CRC.
+    ('SNES', 'Nintendo - Super Nintendo Entertainment System', ['snes', 'superfamicom', 'supernintendo']),
     ('SMS', 'Sega - Master System - Mark III', ['mastersystem', 'segamastersystem', 'sms']),
     ('NDS', 'Nintendo - Nintendo DS', ['nds', 'nintendods']),
     # slot's own art set already covers these three; they are here for a run that asks for them.
@@ -62,7 +65,7 @@ SYSTEMS = [
     ('GB', 'Nintendo - Game Boy', ['gameboy', 'gb']),
     ('GBC', 'Nintendo - Game Boy Color', ['gameboycolor', 'gbc']),
 ]
-DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SMS', 'NDS')
+DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'SMS', 'NDS')
 
 MEDIA = ('support-texture', 'wheel')
 # A label is shown a couple of hundred pixels wide; this keeps detail for a 2x export without
