@@ -55,6 +55,11 @@ SYSTEMS = [
     # For EverFront (github.com/nelynes/everfront), which shelves both. Ahead of the DS, whose
     # 7,500 dumps take weeks of quota, so they aren't queued behind it.
     ('NES', 'Nintendo - Nintendo Entertainment System', ['nes', 'nintendoentertainmentsystem']),
+    # The Famicom's cartridges are in the NES database above. Its Disk System's disks are a
+    # database and a ScreenScraper system of their own; slotPlus shelves them with the NES, so
+    # they share its folder. A disk is filed under the checksum of its .fds with no 16-byte
+    # fwNES header, as No-Intro lists it.
+    ('NES', 'Nintendo - Family Computer Disk System', ['famicomdisksystem', 'fds', 'familycomputerdisksystem']),
     # For the GKD 350H Ultra build, whose near-square screen suits the SNES. Also ahead of the DS.
     # No-Intro's SNES dumps carry no copier header, so a game is filed under its headerless CRC.
     ('SNES', 'Nintendo - Super Nintendo Entertainment System', ['snes', 'superfamicom', 'supernintendo']),
@@ -65,6 +70,10 @@ SYSTEMS = [
     ('GB', 'Nintendo - Game Boy', ['gameboy', 'gb']),
     ('GBC', 'Nintendo - Game Boy Color', ['gameboycolor', 'gbc']),
 ]
+# A system ScreenScraper's list may not name as expected is passed over with a warning, where
+# any other stops the run: the Disk System was added without a look at the list (2026-12-12),
+# and must not hold up the systems queued behind it.
+OPTIONAL = {'Nintendo - Family Computer Disk System'}
 DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'SMS', 'NDS')
 
 MEDIA = ('support-texture', 'wheel')
@@ -188,6 +197,9 @@ def resolve_ids(listed, systems):
                 ids[dat] = hits[0]
                 break
         else:
+            if dat in OPTIONAL:
+                print(f'ScreenScraper has no single system named any of {candidates} for {dat}: passed over')
+                continue
             sys.exit(f'ScreenScraper has no single system named any of {candidates} for {dat}')
     if len(set(ids.values())) != len(ids):
         sys.exit(f'two systems took the same ScreenScraper id: {ids}')
@@ -206,13 +218,14 @@ def parse_dat(text):
 
     The NES database lists each game twice, with its 16-byte iNES header (.nes) and without it
     (.unh). Only the headered dump is kept, as roms are kept on a card, so a game is asked about
-    once rather than twice."""
+    once rather than twice. The Disk System's lists each disk as a .fds and as a .qd (a Quick
+    Disk image, a little longer); only the .fds is kept."""
     out = {}
     for block in re.finditer(r'game\s*\((.*?)\n\)', text, re.S):
         body = block.group(1)
         name = re.search(r'name\s+"([^"]+)"', body)
         rom = re.search(r'rom\s*\(\s*name\s+"([^"]+)"\s+size\s+(\d+)\s+crc\s+([0-9A-Fa-f]{8})', body)
-        if rom and rom.group(1).lower().endswith('.unh'):
+        if rom and rom.group(1).lower().endswith(('.unh', '.qd')):
             continue
         if name and rom:
             out[rom.group(3).upper()] = (name.group(1), rom.group(1), int(rom.group(2)))
@@ -282,7 +295,7 @@ def write_sources(path, files):
 
 def probe(c, ids, folder, crc):
     for f, dat, _ in SYSTEMS:
-        if f != folder:
+        if f != folder or dat not in ids:
             continue
         entry = dat_entries(dat).get(crc.upper())
         if not entry:
@@ -320,6 +333,7 @@ def main():
     if not listed:
         sys.exit('ScreenScraper would not list its systems: check the credentials')
     ids = resolve_ids(listed, systems)
+    systems = [s for s in systems if s[1] in ids]
     for folder, dat, _ in systems:
         print(f'{dat}: ScreenScraper system {ids[dat]}')
 

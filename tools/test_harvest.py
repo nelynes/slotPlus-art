@@ -46,12 +46,19 @@ class ResolveIds(unittest.TestCase):
             'Sega - Game Gear': 21, 'SNK - Neo Geo Pocket': 25, 'SNK - Neo Geo Pocket Color': 82,
             'NEC - PC Engine - TurboGrafx 16': 31, 'Nintendo - Nintendo DS': 15,
             'Nintendo - Nintendo Entertainment System': 3, 'Sega - Master System - Mark III': 2,
+            'Nintendo - Family Computer Disk System': 107,
             'Nintendo - Super Nintendo Entertainment System': 4,
         })
 
     def test_a_system_with_no_matching_name_stops_the_run(self):
         with self.assertRaises(SystemExit):
             harvest.resolve_ids(LISTED[:1], [('Lynx', 'Atari - Lynx', ['lynx'])])
+
+    def test_the_disk_system_is_passed_over_when_the_list_does_not_name_it(self):
+        fds = ('NES', 'Nintendo - Family Computer Disk System', ['famicomdisksystem', 'fds'])
+        nes = ('NES', 'Nintendo - Nintendo Entertainment System', ['nes'])
+        listed = [s for s in LISTED if s['id'] != '107']
+        self.assertEqual(harvest.resolve_ids(listed, [nes, fds]), {'Nintendo - Nintendo Entertainment System': 3})
 
     def test_a_name_two_systems_share_falls_through_to_the_next(self):
         listed = [{'id': '1', 'noms': {'nom_eu': 'Lynx'}}, {'id': '2', 'noms': {'nom_eu': 'Lynx', 'nom_retropie': 'atarilynx'}}]
@@ -84,6 +91,19 @@ game (
 '''
         self.assertEqual(harvest.parse_dat(text),
                          {'393A432F': ('Super Mario Bros. (World)', 'Super Mario Bros. (World).nes', 40976)})
+
+
+    def test_a_disk_is_kept_as_its_fds_and_not_its_quick_disk_image(self):
+        text = '''game (
+\tname "Metroid (Japan)"
+\trom ( name "Metroid (Japan).fds" size 131000 crc 12345678 md5 00 sha1 00 )
+)
+game (
+\tname "Metroid (Japan)"
+\trom ( name "Metroid (Japan).qd" size 131072 crc 9ABCDEF0 md5 00 sha1 00 )
+)
+'''
+        self.assertEqual(harvest.parse_dat(text), {'12345678': ('Metroid (Japan)', 'Metroid (Japan).fds', 131000)})
 
 
 class TodoFor(unittest.TestCase):
