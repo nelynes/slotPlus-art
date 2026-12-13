@@ -57,6 +57,12 @@ jobs:
           set -eu
           python tools/harvest.py --systems "$SYSTEMS" ${LIMIT:+--limit "$LIMIT"}
 
+      # Which dump's art each title leads to, for roms whose checksum is their own (a fan
+      # translation): slotPlus looks those up by name. A failure here never loses the harvest.
+      - name: Name the games
+        continue-on-error: true
+        run: python tools/names.py
+
       - name: Commit what was found
         id: commit
         run: |
