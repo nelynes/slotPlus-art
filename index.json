@@ -1400,6 +1400,10 @@
   "support-texture": "GG/support-texture/02BBF994.png",
   "wheel": "GG/wheel/02BBF994.png"
  },
+ "02BD3715": {
+  "support-texture": "SNES/support-texture/02BD3715.png",
+  "wheel": "SNES/wheel/02BD3715.png"
+ },
  "02C1035A": {
   "support-texture": "GBC/support-texture/02C1035A.png",
   "wheel": "GBC/wheel/02C1035A.png",
@@ -2294,6 +2298,9 @@
  "047270F1": {
   "support-texture": "SNES/support-texture/047270F1.png",
   "wheel": "SNES/wheel/047270F1.png"
+ },
+ "0472ABB6": {
+  "wheel": "SNES/wheel/0472ABB6.png"
  },
  "0472D5AA": {
   "support-texture": "NDS/support-texture/0472D5AA.png",
@@ -3260,6 +3267,9 @@
  "063A95AC": {
   "support-texture": "NDS/support-texture/063A95AC.png"
  },
+ "063FC723": {
+  "wheel": "SNES/wheel/063FC723.png"
+ },
  "06441E8B": {
   "wheel": "NDS/wheel/06441E8B.png"
  },
@@ -3285,6 +3295,9 @@
  },
  "065A3BF5": {
   "wheel": "GBC/wheel/065A3BF5.png"
+ },
+ "065F9B21": {
+  "wheel": "SNES/wheel/065F9B21.png"
  },
  "066073A4": {
   "support-texture": "NES/support-texture/066073A4.png",
@@ -3347,6 +3360,9 @@
  },
  "06787700": {
   "support-texture": "NES/support-texture/06787700.png"
+ },
+ "067AEFB1": {
+  "wheel": "SNES/wheel/067AEFB1.png"
  },
  "067D31E7": {
   "support-texture": "NES/support-texture/067D31E7.png",
@@ -3947,6 +3963,9 @@
   "support-texture": "NES/support-texture/07A62908.png",
   "wheel": "NES/wheel/07A62908.png"
  },
+ "07A6BAEE": {
+  "wheel": "SNES/wheel/07A6BAEE.png"
+ },
  "07A73D0A": {
   "support-texture": "GBA/support-texture/07A73D0A.png",
   "wheel": "GBA/wheel/07A73D0A.png",
@@ -4180,6 +4199,9 @@
   "support-texture": "TG16/support-texture/083C956A.png",
   "wheel": "TG16/wheel/083C956A.png"
  },
+ "083F03A2": {
+  "wheel": "SNES/wheel/083F03A2.png"
+ },
  "08418396": {
   "wheel": "NDS/wheel/08418396.png"
  },
@@ -4301,6 +4323,9 @@
  "086BD9A0": {
   "support-texture": "NES/support-texture/086BD9A0.png",
   "wheel": "NES/wheel/086BD9A0.png"
+ },
+ "086D1239": {
+  "wheel": "SNES/wheel/086D1239.png"
  },
  "086DD112": {
   "support-texture": "NES/support-texture/086DD112.png",
@@ -4688,6 +4713,10 @@
   "support-texture": "NES/support-texture/092B5361.png",
   "wheel": "NES/wheel/092B5361.png"
  },
+ "092D8989": {
+  "support-texture": "SNES/support-texture/092D8989.png",
+  "wheel": "SNES/wheel/092D8989.png"
+ },
  "093054FC": {
   "support-texture": "GBA/support-texture/093054FC.png",
   "wheel": "GBA/wheel/093054FC.png",
@@ -4796,6 +4825,13 @@
    "ground": "030304",
    "sure": false
   }
+ },
+ "095F2969": {
+  "wheel": "SNES/wheel/095F2969.png"
+ },
+ "0966AAC3": {
+  "support-texture": "SNES/support-texture/0966AAC3.png",
+  "wheel": "SNES/wheel/0966AAC3.png"
  },
  "09692C77": {
   "support-texture": "SNES/support-texture/09692C77.png",
@@ -5217,6 +5253,9 @@
   "support-texture": "SNES/support-texture/0A20E602.png",
   "wheel": "SNES/wheel/0A20E602.png"
  },
+ "0A21F6D5": {
+  "wheel": "SNES/wheel/0A21F6D5.png"
+ },
  "0A25EEC5": {
   "support-texture": "GG/support-texture/0A25EEC5.png",
   "wheel": "GG/wheel/0A25EEC5.png"
@@ -5252,6 +5291,9 @@
  "0A3BB8BA": {
   "support-texture": "NES/support-texture/0A3BB8BA.png",
   "wheel": "NES/wheel/0A3BB8BA.png"
+ },
+ "0A3C31DD": {
+  "wheel": "SNES/wheel/0A3C31DD.png"
  },
  "0A3CCCA6": {
   "support-texture": "NDS/support-texture/0A3CCCA6.png",
@@ -5297,6 +5339,10 @@
  "0A49407D": {
   "support-texture": "GG/support-texture/0A49407D.png",
   "wheel": "GG/wheel/0A49407D.png"
+ },
+ "0A4A6D4D": {
+  "support-texture": "SNES/support-texture/0A4A6D4D.png",
+  "wheel": "SNES/wheel/0A4A6D4D.png"
  },
  "0A4E0ED2": {
   "support-texture": "GBA/support-texture/0A4E0ED2.png",
@@ -6265,6 +6311,9 @@
   "support-texture": "SNES/support-texture/0BF543BF.png",
   "wheel": "SNES/wheel/0BF543BF.png"
  },
+ "0BF62746": {
+  "wheel": "SNES/wheel/0BF62746.png"
+ },
  "0BFC4DC1": {
   "support-texture": "NDS/support-texture/0BFC4DC1.png",
   "wheel": "NDS/wheel/0BFC4DC1.png"
@@ -6857,6 +6906,9 @@
  "0D284538": {
   "support-texture": "NES/support-texture/0D284538.png",
   "wheel": "NES/wheel/0D284538.png"
+ },
+ "0D2B95A8": {
+  "support-texture": "SNES/support-texture/0D2B95A8.png"
  },
  "0D2CBA9F": {
   "wheel": "NES/wheel/0D2CBA9F.png"
@@ -7547,6 +7599,9 @@
  "0E7E7102": {
   "support-texture": "SNES/support-texture/0E7E7102.png",
   "wheel": "SNES/wheel/0E7E7102.png"
+ },
+ "0E89FA41": {
+  "wheel": "SNES/wheel/0E89FA41.png"
  },
  "0E8AE847": {
   "support-texture": "SNES/support-texture/0E8AE847.png",
@@ -9621,6 +9676,10 @@
   "support-texture": "NES/support-texture/12A6CB14.png",
   "wheel": "NES/wheel/12A6CB14.png"
  },
+ "12A80829": {
+  "support-texture": "SNES/support-texture/12A80829.png",
+  "wheel": "SNES/wheel/12A80829.png"
+ },
  "12AA524C": {
   "support-texture": "GBA/support-texture/12AA524C.png",
   "wheel": "GBA/wheel/12AA524C.png",
@@ -9655,6 +9714,10 @@
  "12B592F2": {
   "support-texture": "SNES/support-texture/12B592F2.png",
   "wheel": "SNES/wheel/12B592F2.png"
+ },
+ "12BE0709": {
+  "support-texture": "SNES/support-texture/12BE0709.png",
+  "wheel": "SNES/wheel/12BE0709.png"
  },
  "12C2BED5": {
   "support-texture": "NDS/support-texture/12C2BED5.png",
@@ -9895,6 +9958,9 @@
    "sure": true
   }
  },
+ "131AC196": {
+  "wheel": "SNES/wheel/131AC196.png"
+ },
  "131B09F2": {
   "support-texture": "GB/support-texture/131B09F2.png",
   "wheel": "GB/wheel/131B09F2.png",
@@ -9967,6 +10033,9 @@
  "1345ED19": {
   "support-texture": "SNES/support-texture/1345ED19.png",
   "wheel": "SNES/wheel/1345ED19.png"
+ },
+ "13493D79": {
+  "wheel": "SNES/wheel/13493D79.png"
  },
  "134F91D7": {
   "support-texture": "GB/support-texture/134F91D7.png",
@@ -10094,6 +10163,9 @@
   "support-texture": "NES/support-texture/1376A389.png",
   "wheel": "NES/wheel/1376A389.png"
  },
+ "137999CD": {
+  "support-texture": "SNES/support-texture/137999CD.png"
+ },
  "137B0F9A": {
   "support-texture": "GBA/support-texture/137B0F9A.png",
   "wheel": "GBA/wheel/137B0F9A.png",
@@ -10156,6 +10228,9 @@
  "138D1018": {
   "support-texture": "WS/support-texture/138D1018.png",
   "wheel": "WS/wheel/138D1018.png"
+ },
+ "13951A1C": {
+  "wheel": "SNES/wheel/13951A1C.png"
  },
  "139578D9": {
   "support-texture": "NDS/support-texture/139578D9.png",
@@ -10236,6 +10311,9 @@
    "ground": "044ea2",
    "sure": false
   }
+ },
+ "13C2376E": {
+  "wheel": "SNES/wheel/13C2376E.png"
  },
  "13C65089": {
   "support-texture": "NDS/support-texture/13C65089.png",
@@ -10346,6 +10424,9 @@
    "ground": "a6cce4",
    "sure": false
   }
+ },
+ "13F85451": {
+  "wheel": "SNES/wheel/13F85451.png"
  },
  "13F9971B": {
   "support-texture": "NDS/support-texture/13F9971B.png",
@@ -10545,6 +10626,10 @@
  "146857B4": {
   "support-texture": "NDS/support-texture/146857B4.png",
   "wheel": "NDS/wheel/146857B4.png"
+ },
+ "14756B56": {
+  "support-texture": "SNES/support-texture/14756B56.png",
+  "wheel": "SNES/wheel/14756B56.png"
  },
  "14785D9C": {
   "wheel": "NES/wheel/14785D9C.png"
@@ -11157,6 +11242,10 @@
    "sure": false
   }
  },
+ "1591D202": {
+  "support-texture": "SNES/support-texture/1591D202.png",
+  "wheel": "SNES/wheel/1591D202.png"
+ },
  "159673DB": {
   "support-texture": "GBC/support-texture/159673DB.png",
   "wheel": "GBC/wheel/159673DB.png",
@@ -11343,6 +11432,9 @@
  },
  "15E9A7F7": {
   "support-texture": "NES/support-texture/15E9A7F7.png"
+ },
+ "15ECABDC": {
+  "wheel": "SNES/wheel/15ECABDC.png"
  },
  "15EE889A": {
   "support-texture": "TG16/support-texture/15EE889A.png",
@@ -11790,6 +11882,10 @@
   "support-texture": "NES/support-texture/16C8CDD5.png",
   "wheel": "NES/wheel/16C8CDD5.png"
  },
+ "16CB656A": {
+  "support-texture": "SNES/support-texture/16CB656A.png",
+  "wheel": "SNES/wheel/16CB656A.png"
+ },
  "16CB71F5": {
   "support-texture": "Lynx/support-texture/16CB71F5.png"
  },
@@ -11948,6 +12044,9 @@
    "ground": "0f1010",
    "sure": false
   }
+ },
+ "17239E91": {
+  "wheel": "SNES/wheel/17239E91.png"
  },
  "1725E556": {
   "support-texture": "SNES/support-texture/1725E556.png",
@@ -12751,6 +12850,9 @@
   "support-texture": "SMS/support-texture/1890F407.png",
   "wheel": "SMS/wheel/1890F407.png"
  },
+ "1891AF9F": {
+  "wheel": "SNES/wheel/1891AF9F.png"
+ },
  "1895299C": {
   "support-texture": "SNES/support-texture/1895299C.png",
   "wheel": "SNES/wheel/1895299C.png"
@@ -13065,6 +13167,9 @@
    "ground": "a5844f",
    "sure": true
   }
+ },
+ "1953FE8F": {
+  "wheel": "SNES/wheel/1953FE8F.png"
  },
  "19591BDE": {
   "support-texture": "NDS/support-texture/19591BDE.png",
@@ -14361,6 +14466,9 @@
    "sure": false
   }
  },
+ "1B71A609": {
+  "support-texture": "SNES/support-texture/1B71A609.png"
+ },
  "1B731C3B": {
   "support-texture": "NES/support-texture/1B731C3B.png",
   "wheel": "NES/wheel/1B731C3B.png"
@@ -14878,6 +14986,10 @@
   "support-texture": "NDS/support-texture/1C50ABF9.png",
   "wheel": "NDS/wheel/1C50ABF9.png"
  },
+ "1C528459": {
+  "support-texture": "SNES/support-texture/1C528459.png",
+  "wheel": "SNES/wheel/1C528459.png"
+ },
  "1C53886F": {
   "support-texture": "NDS/support-texture/1C53886F.png",
   "wheel": "NDS/wheel/1C53886F.png"
@@ -15184,6 +15296,9 @@
   "support-texture": "NES/support-texture/1CD372D2.png",
   "wheel": "NES/wheel/1CD372D2.png"
  },
+ "1CD63042": {
+  "wheel": "SNES/wheel/1CD63042.png"
+ },
  "1CDBB270": {
   "support-texture": "NDS/support-texture/1CDBB270.png",
   "wheel": "NDS/wheel/1CDBB270.png"
@@ -15407,6 +15522,9 @@
  "1D3FA6AF": {
   "support-texture": "NES/support-texture/1D3FA6AF.png",
   "wheel": "NES/wheel/1D3FA6AF.png"
+ },
+ "1D43FA3B": {
+  "wheel": "SNES/wheel/1D43FA3B.png"
  },
  "1D451BDC": {
   "wheel": "NDS/wheel/1D451BDC.png"
@@ -15795,6 +15913,9 @@
   "support-texture": "SNES/support-texture/1E079AC0.png",
   "wheel": "SNES/wheel/1E079AC0.png"
  },
+ "1E0E2755": {
+  "wheel": "SNES/wheel/1E0E2755.png"
+ },
  "1E107999": {
   "support-texture": "GBA/support-texture/1E107999.png",
   "wheel": "GBA/wheel/1E107999.png",
@@ -16103,6 +16224,10 @@
   "support-texture": "NES/support-texture/1EB20B53.png",
   "wheel": "NES/wheel/1EB20B53.png"
  },
+ "1EB48F3C": {
+  "support-texture": "SNES/support-texture/1EB48F3C.png",
+  "wheel": "SNES/wheel/1EB48F3C.png"
+ },
  "1EBBD8CB": {
   "support-texture": "NES/support-texture/1EBBD8CB.png",
   "wheel": "NES/wheel/1EBBD8CB.png"
@@ -16311,6 +16436,9 @@
   "support-texture": "NES/support-texture/1F22CCB1.png",
   "wheel": "NES/wheel/1F22CCB1.png"
  },
+ "1F253AA5": {
+  "wheel": "SNES/wheel/1F253AA5.png"
+ },
  "1F2708D5": {
   "support-texture": "GBA/support-texture/1F2708D5.png",
   "wheel": "GBA/wheel/1F2708D5.png",
@@ -16352,6 +16480,9 @@
  },
  "1F44AFAA": {
   "wheel": "NDS/wheel/1F44AFAA.png"
+ },
+ "1F44EA77": {
+  "wheel": "SNES/wheel/1F44EA77.png"
  },
  "1F475629": {
   "support-texture": "NES/support-texture/1F475629.png",
@@ -16648,6 +16779,9 @@
  "1FEDECAE": {
   "support-texture": "NES/support-texture/1FEDECAE.png",
   "wheel": "NES/wheel/1FEDECAE.png"
+ },
+ "1FEEE8A2": {
+  "wheel": "SNES/wheel/1FEEE8A2.png"
  },
  "1FF17827": {
   "support-texture": "NES/support-texture/1FF17827.png",
@@ -17396,6 +17530,9 @@
    "sure": true
   }
  },
+ "214A438E": {
+  "wheel": "SNES/wheel/214A438E.png"
+ },
  "214B9BC6": {
   "support-texture": "NES/support-texture/214B9BC6.png",
   "wheel": "NES/wheel/214B9BC6.png"
@@ -17552,6 +17689,10 @@
    "ground": "070a0b",
    "sure": false
   }
+ },
+ "218B11F8": {
+  "support-texture": "SNES/support-texture/218B11F8.png",
+  "wheel": "SNES/wheel/218B11F8.png"
  },
  "218EAA50": {
   "support-texture": "NES/support-texture/218EAA50.png",
@@ -18161,6 +18302,10 @@
   "support-texture": "SNES/support-texture/22D08E51.png",
   "wheel": "SNES/wheel/22D08E51.png"
  },
+ "22D22FD8": {
+  "support-texture": "SNES/support-texture/22D22FD8.png",
+  "wheel": "SNES/wheel/22D22FD8.png"
+ },
  "22D47D51": {
   "support-texture": "Lynx/support-texture/22D47D51.png",
   "wheel": "Lynx/wheel/22D47D51.png"
@@ -18720,6 +18865,9 @@
  "23BE5730": {
   "support-texture": "NES/support-texture/23BE5730.png",
   "wheel": "NES/wheel/23BE5730.png"
+ },
+ "23C688E9": {
+  "wheel": "SNES/wheel/23C688E9.png"
  },
  "23CA6237": {
   "support-texture": "SNES/support-texture/23CA6237.png",
@@ -19305,6 +19453,9 @@
    "sure": false
   }
  },
+ "24D61AC3": {
+  "wheel": "SNES/wheel/24D61AC3.png"
+ },
  "24D6D73B": {
   "support-texture": "NES/support-texture/24D6D73B.png",
   "wheel": "NES/wheel/24D6D73B.png"
@@ -19657,6 +19808,9 @@
  "25941C41": {
   "support-texture": "NDS/support-texture/25941C41.png"
  },
+ "2599D8BD": {
+  "wheel": "SNES/wheel/2599D8BD.png"
+ },
  "259CDD6F": {
   "support-texture": "GBA/support-texture/259CDD6F.png",
   "wheel": "GBA/wheel/259CDD6F.png",
@@ -19838,6 +19992,9 @@
  "25E0F6E9": {
   "support-texture": "TG16/support-texture/25E0F6E9.png",
   "wheel": "TG16/wheel/25E0F6E9.png"
+ },
+ "25E19B04": {
+  "wheel": "SNES/wheel/25E19B04.png"
  },
  "25E220C1": {
   "support-texture": "NDS/support-texture/25E220C1.png",
@@ -20134,6 +20291,9 @@
   "support-texture": "NES/support-texture/264B4EFB.png",
   "wheel": "NES/wheel/264B4EFB.png"
  },
+ "264BB94B": {
+  "wheel": "SNES/wheel/264BB94B.png"
+ },
  "264F7A95": {
   "support-texture": "GBA/support-texture/264F7A95.png",
   "wheel": "GBA/wheel/264F7A95.png",
@@ -20202,6 +20362,10 @@
  },
  "265B3B03": {
   "support-texture": "NDS/support-texture/265B3B03.png"
+ },
+ "265E1C47": {
+  "support-texture": "SNES/support-texture/265E1C47.png",
+  "wheel": "SNES/wheel/265E1C47.png"
  },
  "265F4544": {
   "support-texture": "NDS/support-texture/265F4544.png",
@@ -20337,6 +20501,12 @@
    "ground": "837e5f",
    "sure": false
   }
+ },
+ "26A4F6C3": {
+  "support-texture": "SNES/support-texture/26A4F6C3.png"
+ },
+ "26A6D609": {
+  "wheel": "SNES/wheel/26A6D609.png"
  },
  "26A9C3F4": {
   "support-texture": "SNES/support-texture/26A9C3F4.png",
@@ -20772,6 +20942,9 @@
   "support-texture": "SNES/support-texture/27716E55.png",
   "wheel": "SNES/wheel/27716E55.png"
  },
+ "2773C3C5": {
+  "wheel": "SNES/wheel/2773C3C5.png"
+ },
  "2774462C": {
   "support-texture": "TG16/support-texture/2774462C.png",
   "wheel": "TG16/wheel/2774462C.png"
@@ -20809,6 +20982,9 @@
  "27815B78": {
   "support-texture": "SNES/support-texture/27815B78.png",
   "wheel": "SNES/wheel/27815B78.png"
+ },
+ "2782B626": {
+  "wheel": "SNES/wheel/2782B626.png"
  },
  "2784F3F2": {
   "support-texture": "GBA/support-texture/2784F3F2.png",
@@ -21002,6 +21178,9 @@
   "support-texture": "NDS/support-texture/27D4D93D.png",
   "wheel": "NDS/wheel/27D4D93D.png"
  },
+ "27D62709": {
+  "wheel": "SNES/wheel/27D62709.png"
+ },
  "27D74C50": {
   "support-texture": "GB/support-texture/27D74C50.png",
   "wheel": "GB/wheel/27D74C50.png",
@@ -21108,6 +21287,12 @@
    "ground": "d2ae8a",
    "sure": false
   }
+ },
+ "280B275E": {
+  "wheel": "SNES/wheel/280B275E.png"
+ },
+ "280E9777": {
+  "wheel": "SNES/wheel/280E9777.png"
  },
  "2812036B": {
   "support-texture": "GB/support-texture/2812036B.png",
@@ -21297,6 +21482,9 @@
   "support-texture": "NDS/support-texture/284EF490.png",
   "wheel": "NDS/wheel/284EF490.png"
  },
+ "285A51FD": {
+  "wheel": "SNES/wheel/285A51FD.png"
+ },
  "285BA659": {
   "support-texture": "NES/support-texture/285BA659.png",
   "wheel": "NES/wheel/285BA659.png"
@@ -21338,6 +21526,9 @@
    "ground": "c39201",
    "sure": true
   }
+ },
+ "287592A7": {
+  "wheel": "SNES/wheel/287592A7.png"
  },
  "287D0973": {
   "support-texture": "NDS/support-texture/287D0973.png",
@@ -21552,6 +21743,9 @@
  },
  "28EB676D": {
   "wheel": "NDS/wheel/28EB676D.png"
+ },
+ "28EE44B2": {
+  "wheel": "SNES/wheel/28EE44B2.png"
  },
  "28F0A921": {
   "support-texture": "GBA/support-texture/28F0A921.png",
@@ -22174,6 +22368,9 @@
  "2A458B9C": {
   "support-texture": "NES/support-texture/2A458B9C.png",
   "wheel": "NES/wheel/2A458B9C.png"
+ },
+ "2A4860E4": {
+  "wheel": "SNES/wheel/2A4860E4.png"
  },
  "2A4A2D2B": {
   "support-texture": "GB/support-texture/2A4A2D2B.png",
@@ -22816,6 +23013,9 @@
   "support-texture": "SMS/support-texture/2B86BCD7.png",
   "wheel": "SMS/wheel/2B86BCD7.png"
  },
+ "2B87DBAA": {
+  "wheel": "SNES/wheel/2B87DBAA.png"
+ },
  "2B88BEE8": {
   "support-texture": "SNES/support-texture/2B88BEE8.png",
   "wheel": "SNES/wheel/2B88BEE8.png"
@@ -22840,6 +23040,9 @@
  },
  "2B8D171F": {
   "support-texture": "NES/support-texture/2B8D171F.png"
+ },
+ "2B8DEB64": {
+  "wheel": "SNES/wheel/2B8DEB64.png"
  },
  "2B8E81C6": {
   "support-texture": "SNES/support-texture/2B8E81C6.png",
@@ -22941,6 +23144,10 @@
  "2BCDB8FA": {
   "support-texture": "SMS/support-texture/2BCDB8FA.png",
   "wheel": "SMS/wheel/2BCDB8FA.png"
+ },
+ "2BCDF855": {
+  "support-texture": "SNES/support-texture/2BCDF855.png",
+  "wheel": "SNES/wheel/2BCDF855.png"
  },
  "2BCF66D4": {
   "support-texture": "GBA/support-texture/2BCF66D4.png",
@@ -23312,6 +23519,9 @@
    "ground": "f7f7e9",
    "sure": false
   }
+ },
+ "2C7E4397": {
+  "wheel": "SNES/wheel/2C7E4397.png"
  },
  "2C8488B2": {
   "support-texture": "GBA/support-texture/2C8488B2.png",
@@ -24067,6 +24277,9 @@
   "support-texture": "NDS/support-texture/2DD469FD.png",
   "wheel": "NDS/wheel/2DD469FD.png"
  },
+ "2DD53BA4": {
+  "wheel": "SNES/wheel/2DD53BA4.png"
+ },
  "2DD5907F": {
   "support-texture": "GBC/support-texture/2DD5907F.png",
   "wheel": "GBC/wheel/2DD5907F.png",
@@ -24279,6 +24492,10 @@
   "support-texture": "NDS/support-texture/2E2E54CA.png",
   "wheel": "NDS/wheel/2E2E54CA.png"
  },
+ "2E2EF6C4": {
+  "support-texture": "SNES/support-texture/2E2EF6C4.png",
+  "wheel": "SNES/wheel/2E2EF6C4.png"
+ },
  "2E31ACD2": {
   "support-texture": "SMS/support-texture/2E31ACD2.png",
   "wheel": "SMS/wheel/2E31ACD2.png"
@@ -24448,6 +24665,9 @@
  "2E96DA8A": {
   "support-texture": "NES/support-texture/2E96DA8A.png",
   "wheel": "NES/wheel/2E96DA8A.png"
+ },
+ "2E9949A5": {
+  "wheel": "SNES/wheel/2E9949A5.png"
  },
  "2E9B1463": {
   "support-texture": "SNES/support-texture/2E9B1463.png",
@@ -24852,6 +25072,9 @@
    "ground": "20252a",
    "sure": false
   }
+ },
+ "2F759F28": {
+  "support-texture": "SNES/support-texture/2F759F28.png"
  },
  "2F7AEF51": {
   "support-texture": "GBC/support-texture/2F7AEF51.png",
@@ -25407,6 +25630,9 @@
    "sure": false
   }
  },
+ "304D4ABC": {
+  "wheel": "SNES/wheel/304D4ABC.png"
+ },
  "304FDB92": {
   "support-texture": "SNES/support-texture/304FDB92.png",
   "wheel": "SNES/wheel/304FDB92.png"
@@ -25534,6 +25760,9 @@
   "support-texture": "NDS/support-texture/309F0E92.png",
   "wheel": "NDS/wheel/309F0E92.png"
  },
+ "30A445E3": {
+  "wheel": "SNES/wheel/30A445E3.png"
+ },
  "30A6FE7F": {
   "support-texture": "NDS/support-texture/30A6FE7F.png",
   "wheel": "NDS/wheel/30A6FE7F.png"
@@ -25625,6 +25854,10 @@
  "30CC3563": {
   "support-texture": "TG16/support-texture/30CC3563.png",
   "wheel": "TG16/wheel/30CC3563.png"
+ },
+ "30CDD029": {
+  "support-texture": "SNES/support-texture/30CDD029.png",
+  "wheel": "SNES/wheel/30CDD029.png"
  },
  "30D04AD9": {
   "support-texture": "GBA/support-texture/30D04AD9.png",
@@ -26327,6 +26560,9 @@
   "support-texture": "WS/support-texture/31E09BED.png",
   "wheel": "WS/wheel/31E09BED.png"
  },
+ "31E23A7E": {
+  "wheel": "SNES/wheel/31E23A7E.png"
+ },
  "31E57A19": {
   "support-texture": "GBA/support-texture/31E57A19.png",
   "wheel": "GBA/wheel/31E57A19.png",
@@ -26565,6 +26801,10 @@
  "324B4D54": {
   "support-texture": "SNES/support-texture/324B4D54.png",
   "wheel": "SNES/wheel/324B4D54.png"
+ },
+ "3250DD13": {
+  "support-texture": "SNES/support-texture/3250DD13.png",
+  "wheel": "SNES/wheel/3250DD13.png"
  },
  "32544634": {
   "support-texture": "GBA/support-texture/32544634.png",
@@ -26915,6 +27155,9 @@
   "support-texture": "NGP/support-texture/32DC2AA2.png",
   "wheel": "NGP/wheel/32DC2AA2.png"
  },
+ "32DCB439": {
+  "wheel": "SNES/wheel/32DCB439.png"
+ },
  "32DFA8C4": {
   "support-texture": "NES/support-texture/32DFA8C4.png",
   "wheel": "NES/wheel/32DFA8C4.png"
@@ -26941,6 +27184,9 @@
  "32E58E5B": {
   "support-texture": "NDS/support-texture/32E58E5B.png",
   "wheel": "NDS/wheel/32E58E5B.png"
+ },
+ "32E62D9C": {
+  "wheel": "SNES/wheel/32E62D9C.png"
  },
  "32E9A0BD": {
   "support-texture": "GBA/support-texture/32E9A0BD.png",
@@ -28162,6 +28408,9 @@
  "355B81A6": {
   "support-texture": "NDS/support-texture/355B81A6.png",
   "wheel": "NDS/wheel/355B81A6.png"
+ },
+ "356EED1B": {
+  "wheel": "SNES/wheel/356EED1B.png"
  },
  "3571F873": {
   "support-texture": "SNES/support-texture/3571F873.png",
@@ -29562,6 +29811,9 @@
   "support-texture": "NES/support-texture/382F26BA.png",
   "wheel": "NES/wheel/382F26BA.png"
  },
+ "3830B9F6": {
+  "wheel": "SNES/wheel/3830B9F6.png"
+ },
  "3836A202": {
   "support-texture": "SNES/support-texture/3836A202.png",
   "wheel": "SNES/wheel/3836A202.png"
@@ -29703,6 +29955,9 @@
  "387FC7D5": {
   "support-texture": "NDS/support-texture/387FC7D5.png"
  },
+ "38830419": {
+  "wheel": "SNES/wheel/38830419.png"
+ },
  "3884797F": {
   "support-texture": "NES/support-texture/3884797F.png",
   "wheel": "NES/wheel/3884797F.png"
@@ -29819,6 +30074,10 @@
  "38B7AF0C": {
   "support-texture": "NES/support-texture/38B7AF0C.png",
   "wheel": "NES/wheel/38B7AF0C.png"
+ },
+ "38B93F5F": {
+  "support-texture": "SNES/support-texture/38B93F5F.png",
+  "wheel": "SNES/wheel/38B93F5F.png"
  },
  "38BBB515": {
   "support-texture": "TG16/support-texture/38BBB515.png",
@@ -30012,6 +30271,9 @@
  "390C4524": {
   "support-texture": "SNES/support-texture/390C4524.png",
   "wheel": "SNES/wheel/390C4524.png"
+ },
+ "390C560F": {
+  "wheel": "SNES/wheel/390C560F.png"
  },
  "390D15B3": {
   "support-texture": "NES/support-texture/390D15B3.png",
@@ -31052,6 +31314,9 @@
   "support-texture": "NDS/support-texture/3B12A5D4.png",
   "wheel": "NDS/wheel/3B12A5D4.png"
  },
+ "3B12AF9A": {
+  "wheel": "SNES/wheel/3B12AF9A.png"
+ },
  "3B12E31D": {
   "support-texture": "NDS/support-texture/3B12E31D.png"
  },
@@ -31181,6 +31446,9 @@
    "ground": "1c191a",
    "sure": true
   }
+ },
+ "3B52D6F5": {
+  "wheel": "SNES/wheel/3B52D6F5.png"
  },
  "3B5F24FC": {
   "support-texture": "GBC/support-texture/3B5F24FC.png",
@@ -31685,6 +31953,9 @@
   "support-texture": "NDS/support-texture/3C348761.png",
   "wheel": "NDS/wheel/3C348761.png"
  },
+ "3C3505C8": {
+  "wheel": "SNES/wheel/3C3505C8.png"
+ },
  "3C35989D": {
   "wheel": "NDS/wheel/3C35989D.png"
  },
@@ -32151,6 +32422,10 @@
   "support-texture": "NDS/support-texture/3D3DF639.png",
   "wheel": "NDS/wheel/3D3DF639.png"
  },
+ "3D3EB686": {
+  "support-texture": "SNES/support-texture/3D3EB686.png",
+  "wheel": "SNES/wheel/3D3EB686.png"
+ },
  "3D400209": {
   "support-texture": "GB/support-texture/3D400209.png",
   "wheel": "GB/wheel/3D400209.png"
@@ -32350,6 +32625,9 @@
  "3DB80669": {
   "support-texture": "NDS/support-texture/3DB80669.png",
   "wheel": "NDS/wheel/3DB80669.png"
+ },
+ "3DBBD86A": {
+  "wheel": "SNES/wheel/3DBBD86A.png"
  },
  "3DBDFDBF": {
   "support-texture": "SNES/support-texture/3DBDFDBF.png",
@@ -32673,6 +32951,10 @@
    "sure": true
   }
  },
+ "3E475F88": {
+  "support-texture": "SNES/support-texture/3E475F88.png",
+  "wheel": "SNES/wheel/3E475F88.png"
+ },
  "3E4CB21C": {
   "support-texture": "GBA/support-texture/3E4CB21C.png",
   "wheel": "GBA/wheel/3E4CB21C.png",
@@ -32771,6 +33053,10 @@
    "ground": "054c92",
    "sure": true
   }
+ },
+ "3E770643": {
+  "support-texture": "SNES/support-texture/3E770643.png",
+  "wheel": "SNES/wheel/3E770643.png"
  },
  "3E79734C": {
   "support-texture": "TG16/support-texture/3E79734C.png",
@@ -32881,6 +33167,9 @@
    "ground": "ddd8ce",
    "sure": false
   }
+ },
+ "3E9F0280": {
+  "wheel": "SNES/wheel/3E9F0280.png"
  },
  "3EA2365B": {
   "support-texture": "GBC/support-texture/3EA2365B.png"
@@ -33827,6 +34116,10 @@
    "ground": "0956c0",
    "sure": true
   }
+ },
+ "406DB120": {
+  "support-texture": "SNES/support-texture/406DB120.png",
+  "wheel": "SNES/wheel/406DB120.png"
  },
  "406EDD8D": {
   "support-texture": "NES/support-texture/406EDD8D.png",
@@ -35022,6 +35315,10 @@
   "support-texture": "NES/support-texture/428D7138.png",
   "wheel": "NES/wheel/428D7138.png"
  },
+ "428EEC49": {
+  "support-texture": "SNES/support-texture/428EEC49.png",
+  "wheel": "SNES/wheel/428EEC49.png"
+ },
  "428F36CD": {
   "support-texture": "TG16/support-texture/428F36CD.png",
   "wheel": "TG16/wheel/428F36CD.png"
@@ -35374,6 +35671,9 @@
  "43308FE0": {
   "support-texture": "NDS/support-texture/43308FE0.png",
   "wheel": "NDS/wheel/43308FE0.png"
+ },
+ "43338739": {
+  "wheel": "SNES/wheel/43338739.png"
  },
  "43373AEE": {
   "support-texture": "SNES/support-texture/43373AEE.png",
@@ -37584,6 +37884,9 @@
   "support-texture": "NDS/support-texture/479145FB.png",
   "wheel": "NDS/wheel/479145FB.png"
  },
+ "47921F29": {
+  "wheel": "SNES/wheel/47921F29.png"
+ },
  "47960EC0": {
   "support-texture": "NDS/support-texture/47960EC0.png",
   "wheel": "NDS/wheel/47960EC0.png"
@@ -37705,6 +38008,9 @@
  "47E09FEC": {
   "support-texture": "SNES/support-texture/47E09FEC.png",
   "wheel": "SNES/wheel/47E09FEC.png"
+ },
+ "47E3047E": {
+  "wheel": "SNES/wheel/47E3047E.png"
  },
  "47E70E08": {
   "support-texture": "GB/support-texture/47E70E08.png",
@@ -39286,6 +39592,9 @@
  "4ADE94AA": {
   "wheel": "GBC/wheel/4ADE94AA.png"
  },
+ "4AE1FDEB": {
+  "wheel": "SNES/wheel/4AE1FDEB.png"
+ },
  "4AE93C10": {
   "support-texture": "SNES/support-texture/4AE93C10.png",
   "wheel": "SNES/wheel/4AE93C10.png"
@@ -39735,6 +40044,10 @@
   "support-texture": "SMS/support-texture/4BC42857.png",
   "wheel": "SMS/wheel/4BC42857.png"
  },
+ "4BC5370D": {
+  "support-texture": "SNES/support-texture/4BC5370D.png",
+  "wheel": "SNES/wheel/4BC5370D.png"
+ },
  "4BD38F17": {
   "support-texture": "TG16/support-texture/4BD38F17.png",
   "wheel": "TG16/wheel/4BD38F17.png"
@@ -39852,6 +40165,9 @@
    "sure": false
   }
  },
+ "4C08BDD7": {
+  "wheel": "SNES/wheel/4C08BDD7.png"
+ },
  "4C09614E": {
   "support-texture": "GBA/support-texture/4C09614E.png",
   "wheel": "GBA/wheel/4C09614E.png",
@@ -39960,9 +40276,16 @@
   "support-texture": "SNES/support-texture/4C2BEA69.png",
   "wheel": "SNES/wheel/4C2BEA69.png"
  },
+ "4C2F09E3": {
+  "support-texture": "SNES/support-texture/4C2F09E3.png"
+ },
  "4C32ECB7": {
   "support-texture": "NDS/support-texture/4C32ECB7.png",
   "wheel": "NDS/wheel/4C32ECB7.png"
+ },
+ "4C3439C2": {
+  "support-texture": "SNES/support-texture/4C3439C2.png",
+  "wheel": "SNES/wheel/4C3439C2.png"
  },
  "4C3A2885": {
   "support-texture": "NDS/support-texture/4C3A2885.png",
@@ -40375,6 +40698,10 @@
   "support-texture": "NES/support-texture/4CE382BE.png",
   "wheel": "NES/wheel/4CE382BE.png"
  },
+ "4CE45705": {
+  "support-texture": "SNES/support-texture/4CE45705.png",
+  "wheel": "SNES/wheel/4CE45705.png"
+ },
  "4CE4F54A": {
   "support-texture": "NES/support-texture/4CE4F54A.png",
   "wheel": "NES/wheel/4CE4F54A.png"
@@ -40436,6 +40763,9 @@
  "4D103236": {
   "support-texture": "WS/support-texture/4D103236.png",
   "wheel": "WS/wheel/4D103236.png"
+ },
+ "4D10A6E3": {
+  "wheel": "SNES/wheel/4D10A6E3.png"
  },
  "4D1352AD": {
   "support-texture": "SNES/support-texture/4D1352AD.png",
@@ -40870,6 +41200,9 @@
    "sure": false
   }
  },
+ "4DBA1FCE": {
+  "wheel": "SNES/wheel/4DBA1FCE.png"
+ },
  "4DC3D903": {
   "support-texture": "SNES/support-texture/4DC3D903.png",
   "wheel": "SNES/wheel/4DC3D903.png"
@@ -40943,6 +41276,9 @@
  "4DE9C299": {
   "support-texture": "NES/support-texture/4DE9C299.png",
   "wheel": "NES/wheel/4DE9C299.png"
+ },
+ "4DEB15C7": {
+  "wheel": "SNES/wheel/4DEB15C7.png"
  },
  "4DEB3821": {
   "support-texture": "NDS/support-texture/4DEB3821.png",
@@ -41732,6 +42068,10 @@
   "support-texture": "NDS/support-texture/4F3FC9EF.png",
   "wheel": "NDS/wheel/4F3FC9EF.png"
  },
+ "4F426638": {
+  "support-texture": "SNES/support-texture/4F426638.png",
+  "wheel": "SNES/wheel/4F426638.png"
+ },
  "4F453A21": {
   "support-texture": "SNES/support-texture/4F453A21.png",
   "wheel": "SNES/wheel/4F453A21.png"
@@ -41821,6 +42161,9 @@
  "4F7705E9": {
   "support-texture": "NDS/support-texture/4F7705E9.png",
   "wheel": "NDS/wheel/4F7705E9.png"
+ },
+ "4F79CB25": {
+  "wheel": "SNES/wheel/4F79CB25.png"
  },
  "4F7F15F5": {
   "support-texture": "NES/support-texture/4F7F15F5.png",
@@ -42066,6 +42409,9 @@
   "support-texture": "NES/support-texture/5008001D.png",
   "wheel": "NES/wheel/5008001D.png"
  },
+ "50089922": {
+  "wheel": "SNES/wheel/50089922.png"
+ },
  "5009215F": {
   "support-texture": "GB/support-texture/5009215F.png",
   "wheel": "GB/wheel/5009215F.png",
@@ -42166,6 +42512,9 @@
  "5027DE83": {
   "support-texture": "NES/support-texture/5027DE83.png",
   "wheel": "NES/wheel/5027DE83.png"
+ },
+ "502A9C9C": {
+  "wheel": "SNES/wheel/502A9C9C.png"
  },
  "50300F58": {
   "support-texture": "SNES/support-texture/50300F58.png",
@@ -42290,6 +42639,9 @@
  "5059DDA8": {
   "support-texture": "NDS/support-texture/5059DDA8.png",
   "wheel": "NDS/wheel/5059DDA8.png"
+ },
+ "505EF4BF": {
+  "wheel": "SNES/wheel/505EF4BF.png"
  },
  "506240E2": {
   "support-texture": "NES/support-texture/506240E2.png",
@@ -42711,6 +43063,9 @@
   "support-texture": "NDS/support-texture/5120FCDD.png",
   "wheel": "NDS/wheel/5120FCDD.png"
  },
+ "5121DA40": {
+  "wheel": "SNES/wheel/5121DA40.png"
+ },
  "512251F9": {
   "support-texture": "NDS/support-texture/512251F9.png",
   "wheel": "NDS/wheel/512251F9.png"
@@ -42801,6 +43156,9 @@
  "514BFCB5": {
   "support-texture": "SNES/support-texture/514BFCB5.png",
   "wheel": "SNES/wheel/514BFCB5.png"
+ },
+ "515588A0": {
+  "wheel": "SNES/wheel/515588A0.png"
  },
  "515595E2": {
   "support-texture": "NDS/support-texture/515595E2.png",
@@ -42941,6 +43299,9 @@
    "ground": "e0c03e",
    "sure": true
   }
+ },
+ "5185292F": {
+  "wheel": "SNES/wheel/5185292F.png"
  },
  "51877E78": {
   "wheel": "NDS/wheel/51877E78.png"
@@ -43210,6 +43571,9 @@
    "ground": "0a0708",
    "sure": true
   }
+ },
+ "51ECA44A": {
+  "wheel": "SNES/wheel/51ECA44A.png"
  },
  "51EF4700": {
   "support-texture": "GBA/support-texture/51EF4700.png",
@@ -43663,6 +44027,9 @@
    "ground": "4dabf5",
    "sure": true
   }
+ },
+ "52A63EA3": {
+  "wheel": "SNES/wheel/52A63EA3.png"
  },
  "52ADA404": {
   "support-texture": "SNES/support-texture/52ADA404.png",
@@ -44218,6 +44585,9 @@
    "ground": "b8770c",
    "sure": false
   }
+ },
+ "53909DC4": {
+  "wheel": "SNES/wheel/53909DC4.png"
  },
  "53918941": {
   "support-texture": "GB/support-texture/53918941.png",
@@ -44813,6 +45183,10 @@
    "sure": false
   }
  },
+ "54A2041E": {
+  "support-texture": "SNES/support-texture/54A2041E.png",
+  "wheel": "SNES/wheel/54A2041E.png"
+ },
  "54A585BC": {
   "support-texture": "SNES/support-texture/54A585BC.png",
   "wheel": "SNES/wheel/54A585BC.png"
@@ -44930,6 +45304,9 @@
  "54DF449B": {
   "support-texture": "NDS/support-texture/54DF449B.png",
   "wheel": "NDS/wheel/54DF449B.png"
+ },
+ "54E8F9EE": {
+  "wheel": "SNES/wheel/54E8F9EE.png"
  },
  "54E92C91": {
   "support-texture": "SNES/support-texture/54E92C91.png",
@@ -45229,6 +45606,9 @@
  "5564B222": {
   "support-texture": "NES/support-texture/5564B222.png",
   "wheel": "NES/wheel/5564B222.png"
+ },
+ "55672A92": {
+  "wheel": "SNES/wheel/55672A92.png"
  },
  "5569CC31": {
   "support-texture": "NDS/support-texture/5569CC31.png"
@@ -46191,6 +46571,10 @@
   "support-texture": "SNES/support-texture/571AEF10.png",
   "wheel": "SNES/wheel/571AEF10.png"
  },
+ "572168C1": {
+  "support-texture": "SNES/support-texture/572168C1.png",
+  "wheel": "SNES/wheel/572168C1.png"
+ },
  "572187F5": {
   "support-texture": "NES/support-texture/572187F5.png",
   "wheel": "NES/wheel/572187F5.png"
@@ -46502,6 +46886,10 @@
  "57AA8E2F": {
   "support-texture": "NES/support-texture/57AA8E2F.png",
   "wheel": "NES/wheel/57AA8E2F.png"
+ },
+ "57B1C3ED": {
+  "support-texture": "SNES/support-texture/57B1C3ED.png",
+  "wheel": "SNES/wheel/57B1C3ED.png"
  },
  "57B3E6C3": {
   "support-texture": "GB/support-texture/57B3E6C3.png",
@@ -46913,6 +47301,9 @@
    "sure": true
   }
  },
+ "5841C08E": {
+  "wheel": "SNES/wheel/5841C08E.png"
+ },
  "58446CE7": {
   "support-texture": "NDS/support-texture/58446CE7.png",
   "wheel": "NDS/wheel/58446CE7.png"
@@ -47019,6 +47410,9 @@
  "58662196": {
   "support-texture": "NES/support-texture/58662196.png",
   "wheel": "NES/wheel/58662196.png"
+ },
+ "5866B551": {
+  "wheel": "SNES/wheel/5866B551.png"
  },
  "58688C0E": {
   "support-texture": "NDS/support-texture/58688C0E.png"
@@ -47374,6 +47768,9 @@
  "592CA827": {
   "support-texture": "NDS/support-texture/592CA827.png",
   "wheel": "NDS/wheel/592CA827.png"
+ },
+ "592DA4C3": {
+  "wheel": "SNES/wheel/592DA4C3.png"
  },
  "592E68FA": {
   "support-texture": "SNES/support-texture/592E68FA.png",
@@ -47790,6 +48187,10 @@
    "ground": "5487a5",
    "sure": false
   }
+ },
+ "59D5E1C5": {
+  "support-texture": "SNES/support-texture/59D5E1C5.png",
+  "wheel": "SNES/wheel/59D5E1C5.png"
  },
  "59D72CB9": {
   "support-texture": "GBA/support-texture/59D72CB9.png",
@@ -48248,6 +48649,9 @@
  "5A87DC39": {
   "support-texture": "NDS/support-texture/5A87DC39.png"
  },
+ "5A88E3FB": {
+  "wheel": "SNES/wheel/5A88E3FB.png"
+ },
  "5A8AAEDB": {
   "support-texture": "NDS/support-texture/5A8AAEDB.png",
   "wheel": "NDS/wheel/5A8AAEDB.png"
@@ -48273,6 +48677,9 @@
   "support-texture": "NES/support-texture/5A908CC4.png",
   "wheel": "NES/wheel/5A908CC4.png"
  },
+ "5A90FC12": {
+  "wheel": "SNES/wheel/5A90FC12.png"
+ },
  "5A941EB1": {
   "support-texture": "NDS/support-texture/5A941EB1.png",
   "wheel": "NDS/wheel/5A941EB1.png"
@@ -48290,6 +48697,9 @@
    "ground": "e6f0f6",
    "sure": true
   }
+ },
+ "5A9BE5A8": {
+  "wheel": "SNES/wheel/5A9BE5A8.png"
  },
  "5A9D5808": {
   "support-texture": "NDS/support-texture/5A9D5808.png",
@@ -49134,6 +49544,10 @@
  "5C55B58C": {
   "support-texture": "GBC/support-texture/5C55B58C.png"
  },
+ "5C58D49B": {
+  "support-texture": "SNES/support-texture/5C58D49B.png",
+  "wheel": "SNES/wheel/5C58D49B.png"
+ },
  "5C5B934D": {
   "support-texture": "GBA/support-texture/5C5B934D.png",
   "wheel": "GBA/wheel/5C5B934D.png",
@@ -49169,6 +49583,10 @@
  "5C663BF7": {
   "support-texture": "NDS/support-texture/5C663BF7.png",
   "wheel": "NDS/wheel/5C663BF7.png"
+ },
+ "5C679918": {
+  "support-texture": "SNES/support-texture/5C679918.png",
+  "wheel": "SNES/wheel/5C679918.png"
  },
  "5C67E309": {
   "wheel": "NDS/wheel/5C67E309.png"
@@ -49388,6 +49806,10 @@
  "5CE19C14": {
   "support-texture": "GG/support-texture/5CE19C14.png"
  },
+ "5CE5FE02": {
+  "support-texture": "SNES/support-texture/5CE5FE02.png",
+  "wheel": "SNES/wheel/5CE5FE02.png"
+ },
  "5CE87CCD": {
   "support-texture": "SNES/support-texture/5CE87CCD.png",
   "wheel": "SNES/wheel/5CE87CCD.png"
@@ -49510,6 +49932,9 @@
    "ground": "100f24",
    "sure": false
   }
+ },
+ "5D2C918D": {
+  "wheel": "SNES/wheel/5D2C918D.png"
  },
  "5D2CEB3C": {
   "support-texture": "NDS/support-texture/5D2CEB3C.png",
@@ -49656,6 +50081,10 @@
  "5D5C50B3": {
   "support-texture": "SMS/support-texture/5D5C50B3.png",
   "wheel": "SMS/wheel/5D5C50B3.png"
+ },
+ "5D5CD849": {
+  "support-texture": "SNES/support-texture/5D5CD849.png",
+  "wheel": "SNES/wheel/5D5CD849.png"
  },
  "5D5D294A": {
   "support-texture": "GBC/support-texture/5D5D294A.png",
@@ -49817,6 +50246,10 @@
    "sure": true
   }
  },
+ "5DAA64F9": {
+  "support-texture": "SNES/support-texture/5DAA64F9.png",
+  "wheel": "SNES/wheel/5DAA64F9.png"
+ },
  "5DACED89": {
   "wheel": "NDS/wheel/5DACED89.png"
  },
@@ -49826,6 +50259,9 @@
  "5DAF9DBD": {
   "support-texture": "SNES/support-texture/5DAF9DBD.png",
   "wheel": "SNES/wheel/5DAF9DBD.png"
+ },
+ "5DB51404": {
+  "wheel": "SNES/wheel/5DB51404.png"
  },
  "5DB86E1C": {
   "support-texture": "GBA/support-texture/5DB86E1C.png",
@@ -50195,6 +50631,9 @@
   "support-texture": "GG/support-texture/5E53C7F7.png",
   "wheel": "GG/wheel/5E53C7F7.png"
  },
+ "5E53EF4A": {
+  "wheel": "SNES/wheel/5E53EF4A.png"
+ },
  "5E55A360": {
   "support-texture": "NDS/support-texture/5E55A360.png",
   "wheel": "NDS/wheel/5E55A360.png"
@@ -50237,6 +50676,9 @@
  "5E6B549D": {
   "support-texture": "NDS/support-texture/5E6B549D.png",
   "wheel": "NDS/wheel/5E6B549D.png"
+ },
+ "5E703DA8": {
+  "wheel": "SNES/wheel/5E703DA8.png"
  },
  "5E72899A": {
   "support-texture": "GBA/support-texture/5E72899A.png",
@@ -50368,6 +50810,9 @@
    "sure": false
   }
  },
+ "5EA2B6BB": {
+  "support-texture": "SNES/support-texture/5EA2B6BB.png"
+ },
  "5EA2E79C": {
   "support-texture": "SNES/support-texture/5EA2E79C.png",
   "wheel": "SNES/wheel/5EA2E79C.png"
@@ -50401,6 +50846,9 @@
  "5EB518D1": {
   "support-texture": "NDS/support-texture/5EB518D1.png",
   "wheel": "NDS/wheel/5EB518D1.png"
+ },
+ "5EB7A3E5": {
+  "wheel": "SNES/wheel/5EB7A3E5.png"
  },
  "5EB9151A": {
   "support-texture": "NES/support-texture/5EB9151A.png",
@@ -50952,6 +51400,9 @@
  "5FD80C8C": {
   "support-texture": "NDS/support-texture/5FD80C8C.png"
  },
+ "5FD8CE41": {
+  "wheel": "SNES/wheel/5FD8CE41.png"
+ },
  "5FE092C6": {
   "support-texture": "GBA/support-texture/5FE092C6.png",
   "wheel": "GBA/wheel/5FE092C6.png",
@@ -51132,6 +51583,10 @@
    "ground": "b09099",
    "sure": false
   }
+ },
+ "60293E16": {
+  "support-texture": "SNES/support-texture/60293E16.png",
+  "wheel": "SNES/wheel/60293E16.png"
  },
  "60305047": {
   "support-texture": "SNES/support-texture/60305047.png",
@@ -51340,6 +51795,10 @@
    "ground": "b9c7b4",
    "sure": false
   }
+ },
+ "60B1B7E0": {
+  "support-texture": "SNES/support-texture/60B1B7E0.png",
+  "wheel": "SNES/wheel/60B1B7E0.png"
  },
  "60B2D4A8": {
   "support-texture": "SNES/support-texture/60B2D4A8.png",
@@ -51691,6 +52150,10 @@
  "615A183B": {
   "support-texture": "SNES/support-texture/615A183B.png",
   "wheel": "SNES/wheel/615A183B.png"
+ },
+ "615DE4CA": {
+  "support-texture": "SNES/support-texture/615DE4CA.png",
+  "wheel": "SNES/wheel/615DE4CA.png"
  },
  "6160829B": {
   "support-texture": "SNES/support-texture/6160829B.png",
@@ -53439,6 +53902,9 @@
    "sure": true
   }
  },
+ "64A67AD5": {
+  "wheel": "SNES/wheel/64A67AD5.png"
+ },
  "64A91E64": {
   "support-texture": "SNES/support-texture/64A91E64.png",
   "wheel": "SNES/wheel/64A91E64.png"
@@ -53958,6 +54424,9 @@
   "support-texture": "SNES/support-texture/65AD4F8D.png",
   "wheel": "SNES/wheel/65AD4F8D.png"
  },
+ "65B4280A": {
+  "wheel": "SNES/wheel/65B4280A.png"
+ },
  "65B8B343": {
   "support-texture": "GBC/support-texture/65B8B343.png",
   "wheel": "GBC/wheel/65B8B343.png",
@@ -54100,6 +54569,10 @@
  "660A9B99": {
   "wheel": "NDS/wheel/660A9B99.png"
  },
+ "660B8CC4": {
+  "support-texture": "SNES/support-texture/660B8CC4.png",
+  "wheel": "SNES/wheel/660B8CC4.png"
+ },
  "660C5754": {
   "support-texture": "GBA/support-texture/660C5754.png",
   "wheel": "GBA/wheel/660C5754.png",
@@ -54127,6 +54600,12 @@
  "6614D234": {
   "support-texture": "NDS/support-texture/6614D234.png",
   "wheel": "NDS/wheel/6614D234.png"
+ },
+ "66180ABE": {
+  "wheel": "SNES/wheel/66180ABE.png"
+ },
+ "661E61F9": {
+  "wheel": "SNES/wheel/661E61F9.png"
  },
  "661E791E": {
   "support-texture": "SNES/support-texture/661E791E.png",
@@ -54783,6 +55262,9 @@
   "support-texture": "NDS/support-texture/67561FBF.png",
   "wheel": "NDS/wheel/67561FBF.png"
  },
+ "67568B74": {
+  "wheel": "SNES/wheel/67568B74.png"
+ },
  "67573BAC": {
   "support-texture": "TG16/support-texture/67573BAC.png",
   "wheel": "TG16/wheel/67573BAC.png"
@@ -54854,6 +55336,9 @@
    "ground": "07080a",
    "sure": true
   }
+ },
+ "6775B6CA": {
+  "wheel": "SNES/wheel/6775B6CA.png"
  },
  "6775CCD6": {
   "support-texture": "GB/support-texture/6775CCD6.png",
@@ -55556,6 +56041,9 @@
   "support-texture": "SNES/support-texture/688382B6.png",
   "wheel": "SNES/wheel/688382B6.png"
  },
+ "689130B5": {
+  "wheel": "SNES/wheel/689130B5.png"
+ },
  "6895E923": {
   "support-texture": "NES/support-texture/6895E923.png",
   "wheel": "NES/wheel/6895E923.png"
@@ -55679,6 +56167,9 @@
  "68C2131A": {
   "support-texture": "NDS/support-texture/68C2131A.png",
   "wheel": "NDS/wheel/68C2131A.png"
+ },
+ "68C675CB": {
+  "wheel": "SNES/wheel/68C675CB.png"
  },
  "68C8B643": {
   "support-texture": "SNES/support-texture/68C8B643.png",
@@ -56030,6 +56521,9 @@
   "support-texture": "NDS/support-texture/69691C23.png",
   "wheel": "NDS/wheel/69691C23.png"
  },
+ "69697009": {
+  "wheel": "SNES/wheel/69697009.png"
+ },
  "696E8892": {
   "wheel": "NDS/wheel/696E8892.png"
  },
@@ -56081,6 +56575,9 @@
    "ground": "c7637f",
    "sure": true
   }
+ },
+ "6986937E": {
+  "wheel": "SNES/wheel/6986937E.png"
  },
  "69876996": {
   "support-texture": "NDS/support-texture/69876996.png",
@@ -56979,6 +57476,9 @@
   "support-texture": "SNES/support-texture/6B321DB6.png",
   "wheel": "SNES/wheel/6B321DB6.png"
  },
+ "6B36B2AF": {
+  "wheel": "SNES/wheel/6B36B2AF.png"
+ },
  "6B39F607": {
   "support-texture": "GB/support-texture/6B39F607.png",
   "wheel": "GB/wheel/6B39F607.png",
@@ -57165,6 +57665,9 @@
    "ground": "f2f2f1",
    "sure": false
   }
+ },
+ "6B90C767": {
+  "wheel": "SNES/wheel/6B90C767.png"
  },
  "6B953095": {
   "support-texture": "SNES/support-texture/6B953095.png",
@@ -57735,6 +58238,10 @@
   "support-texture": "NDS/support-texture/6CA425E5.png",
   "wheel": "NDS/wheel/6CA425E5.png"
  },
+ "6CA61C7B": {
+  "support-texture": "SNES/support-texture/6CA61C7B.png",
+  "wheel": "SNES/wheel/6CA61C7B.png"
+ },
  "6CA71209": {
   "support-texture": "GBC/support-texture/6CA71209.png",
   "wheel": "GBC/wheel/6CA71209.png",
@@ -58266,6 +58773,10 @@
   "support-texture": "NDS/support-texture/6D980C20.png",
   "wheel": "NDS/wheel/6D980C20.png"
  },
+ "6D9A5494": {
+  "support-texture": "SNES/support-texture/6D9A5494.png",
+  "wheel": "SNES/wheel/6D9A5494.png"
+ },
  "6DA18454": {
   "support-texture": "NDS/support-texture/6DA18454.png",
   "wheel": "NDS/wheel/6DA18454.png"
@@ -58746,6 +59257,10 @@
  "6E67785D": {
   "support-texture": "NDS/support-texture/6E67785D.png",
   "wheel": "NDS/wheel/6E67785D.png"
+ },
+ "6E6D087C": {
+  "support-texture": "SNES/support-texture/6E6D087C.png",
+  "wheel": "SNES/wheel/6E6D087C.png"
  },
  "6E7BB436": {
   "support-texture": "GB/support-texture/6E7BB436.png",
@@ -59336,6 +59851,9 @@
    "sure": true
   }
  },
+ "6F8C21F3": {
+  "wheel": "SNES/wheel/6F8C21F3.png"
+ },
  "6F8E46CF": {
   "support-texture": "SMS/support-texture/6F8E46CF.png",
   "wheel": "SMS/wheel/6F8E46CF.png"
@@ -59548,6 +60066,9 @@
  "700E22ED": {
   "support-texture": "NES/support-texture/700E22ED.png",
   "wheel": "NES/wheel/700E22ED.png"
+ },
+ "701009F1": {
+  "wheel": "SNES/wheel/701009F1.png"
  },
  "70103600": {
   "support-texture": "NDS/support-texture/70103600.png",
@@ -60637,6 +61158,9 @@
   "support-texture": "SNES/support-texture/7219DFCA.png",
   "wheel": "SNES/wheel/7219DFCA.png"
  },
+ "721BC7CA": {
+  "wheel": "SNES/wheel/721BC7CA.png"
+ },
  "721C2A8E": {
   "wheel": "NES/wheel/721C2A8E.png"
  },
@@ -60917,6 +61441,9 @@
    "ground": "ece8e1",
    "sure": true
   }
+ },
+ "729F0D04": {
+  "wheel": "SNES/wheel/729F0D04.png"
  },
  "72A0BD81": {
   "support-texture": "NES/support-texture/72A0BD81.png",
@@ -61479,6 +62006,9 @@
    "sure": false
   }
  },
+ "73C906E5": {
+  "wheel": "SNES/wheel/73C906E5.png"
+ },
  "73C994A0": {
   "support-texture": "GB/support-texture/73C994A0.png",
   "wheel": "GB/wheel/73C994A0.png",
@@ -61686,6 +62216,9 @@
  "743B50E4": {
   "support-texture": "NDS/support-texture/743B50E4.png",
   "wheel": "NDS/wheel/743B50E4.png"
+ },
+ "7442AD93": {
+  "wheel": "SNES/wheel/7442AD93.png"
  },
  "744561F3": {
   "support-texture": "GBC/support-texture/744561F3.png",
@@ -61976,6 +62509,9 @@
    "sure": true
   }
  },
+ "74CFFDD6": {
+  "wheel": "SNES/wheel/74CFFDD6.png"
+ },
  "74D210D3": {
   "support-texture": "SNES/support-texture/74D210D3.png",
   "wheel": "SNES/wheel/74D210D3.png"
@@ -62054,6 +62590,9 @@
    "ground": "678db5",
    "sure": false
   }
+ },
+ "74E82EFC": {
+  "wheel": "SNES/wheel/74E82EFC.png"
  },
  "74E8CF1F": {
   "wheel": "NDS/wheel/74E8CF1F.png"
@@ -62395,6 +62934,9 @@
   "support-texture": "SNES/support-texture/75993355.png",
   "wheel": "SNES/wheel/75993355.png"
  },
+ "75993866": {
+  "wheel": "SNES/wheel/75993866.png"
+ },
  "759991FD": {
   "support-texture": "NDS/support-texture/759991FD.png",
   "wheel": "NDS/wheel/759991FD.png"
@@ -62594,6 +63136,9 @@
   "support-texture": "NES/support-texture/76217563.png",
   "wheel": "NES/wheel/76217563.png"
  },
+ "762287C8": {
+  "wheel": "SNES/wheel/762287C8.png"
+ },
  "7623C9CD": {
   "wheel": "NES/wheel/7623C9CD.png"
  },
@@ -62758,6 +63303,9 @@
    "ground": "6a9cd2",
    "sure": true
   }
+ },
+ "7663FC73": {
+  "wheel": "SNES/wheel/7663FC73.png"
  },
  "766C7F9A": {
   "support-texture": "GBA/support-texture/766C7F9A.png",
@@ -62984,6 +63532,9 @@
   "support-texture": "NDS/support-texture/76E797D8.png",
   "wheel": "NDS/wheel/76E797D8.png"
  },
+ "76E80E95": {
+  "wheel": "SNES/wheel/76E80E95.png"
+ },
  "76E8265F": {
   "wheel": "SMS/wheel/76E8265F.png"
  },
@@ -63089,6 +63640,9 @@
   "support-texture": "NDS/support-texture/772BA12A.png",
   "wheel": "NDS/wheel/772BA12A.png"
  },
+ "772C6234": {
+  "support-texture": "SNES/support-texture/772C6234.png"
+ },
  "772D97FB": {
   "support-texture": "GBA/support-texture/772D97FB.png",
   "wheel": "GBA/wheel/772D97FB.png",
@@ -63098,6 +63652,10 @@
    "ground": "fafbf6",
    "sure": true
   }
+ },
+ "772F6EE2": {
+  "support-texture": "SNES/support-texture/772F6EE2.png",
+  "wheel": "SNES/wheel/772F6EE2.png"
  },
  "772FD4D0": {
   "support-texture": "NDS/support-texture/772FD4D0.png",
@@ -63226,6 +63784,9 @@
  "77871727": {
   "support-texture": "SNES/support-texture/77871727.png",
   "wheel": "SNES/wheel/77871727.png"
+ },
+ "778A7676": {
+  "wheel": "SNES/wheel/778A7676.png"
  },
  "7799E1DA": {
   "support-texture": "GBA/support-texture/7799E1DA.png",
@@ -63401,6 +63962,9 @@
  "77D02030": {
   "support-texture": "SNES/support-texture/77D02030.png",
   "wheel": "SNES/wheel/77D02030.png"
+ },
+ "77D1E07D": {
+  "wheel": "SNES/wheel/77D1E07D.png"
  },
  "77D3C5F8": {
   "support-texture": "NES/support-texture/77D3C5F8.png",
@@ -63620,6 +64184,9 @@
    "ground": "14151a",
    "sure": true
   }
+ },
+ "78336CD9": {
+  "wheel": "SNES/wheel/78336CD9.png"
  },
  "78355976": {
   "support-texture": "NES/support-texture/78355976.png",
@@ -64028,6 +64595,9 @@
  "791B87FF": {
   "support-texture": "NDS/support-texture/791B87FF.png",
   "wheel": "NDS/wheel/791B87FF.png"
+ },
+ "7925E2FF": {
+  "wheel": "SNES/wheel/7925E2FF.png"
  },
  "79340526": {
   "support-texture": "NES/support-texture/79340526.png",
@@ -64468,6 +65038,10 @@
   "support-texture": "TG16/support-texture/79D49A0D.png",
   "wheel": "TG16/wheel/79D49A0D.png"
  },
+ "79D50FB1": {
+  "support-texture": "SNES/support-texture/79D50FB1.png",
+  "wheel": "SNES/wheel/79D50FB1.png"
+ },
  "79D54D2B": {
   "support-texture": "NES/support-texture/79D54D2B.png",
   "wheel": "NES/wheel/79D54D2B.png"
@@ -64769,6 +65343,10 @@
  "7A41C1DC": {
   "support-texture": "GG/support-texture/7A41C1DC.png",
   "wheel": "GG/wheel/7A41C1DC.png"
+ },
+ "7A44323B": {
+  "support-texture": "SNES/support-texture/7A44323B.png",
+  "wheel": "SNES/wheel/7A44323B.png"
  },
  "7A44CE88": {
   "support-texture": "GBC/support-texture/7A44CE88.png",
@@ -66028,6 +66606,10 @@
   "support-texture": "NES/support-texture/7CD77C82.png",
   "wheel": "NES/wheel/7CD77C82.png"
  },
+ "7CD789FC": {
+  "support-texture": "SNES/support-texture/7CD789FC.png",
+  "wheel": "SNES/wheel/7CD789FC.png"
+ },
  "7CD86B02": {
   "support-texture": "GBA/support-texture/7CD86B02.png",
   "wheel": "GBA/wheel/7CD86B02.png",
@@ -66666,6 +67248,9 @@
  "7DEF81C1": {
   "support-texture": "NES/support-texture/7DEF81C1.png",
   "wheel": "NES/wheel/7DEF81C1.png"
+ },
+ "7DF6D760": {
+  "wheel": "SNES/wheel/7DF6D760.png"
  },
  "7DF9B3F0": {
   "support-texture": "NDS/support-texture/7DF9B3F0.png",
@@ -68244,6 +68829,10 @@
   "support-texture": "WS/support-texture/80DE367D.png",
   "wheel": "WS/wheel/80DE367D.png"
  },
+ "80DE7CAC": {
+  "support-texture": "SNES/support-texture/80DE7CAC.png",
+  "wheel": "SNES/wheel/80DE7CAC.png"
+ },
  "80DEC5A2": {
   "support-texture": "NES/support-texture/80DEC5A2.png",
   "wheel": "NES/wheel/80DEC5A2.png"
@@ -68338,6 +68927,9 @@
    "sure": true
   },
   "wheel": "GBA/wheel/8103428D.png"
+ },
+ "81042DAB": {
+  "wheel": "SNES/wheel/81042DAB.png"
  },
  "8104E85A": {
   "support-texture": "GBA/support-texture/8104E85A.png",
@@ -68953,6 +69545,9 @@
    "sure": true
   }
  },
+ "82176D55": {
+  "wheel": "SNES/wheel/82176D55.png"
+ },
  "821838BC": {
   "support-texture": "GBA/support-texture/821838BC.png",
   "wheel": "GBA/wheel/821838BC.png",
@@ -69106,6 +69701,9 @@
  "8269F706": {
   "support-texture": "NES/support-texture/8269F706.png",
   "wheel": "NES/wheel/8269F706.png"
+ },
+ "826ADA3D": {
+  "wheel": "SNES/wheel/826ADA3D.png"
  },
  "826EA662": {
   "support-texture": "NES/support-texture/826EA662.png",
@@ -69401,6 +69999,9 @@
   "support-texture": "SMS/support-texture/82FDA895.png",
   "wheel": "SMS/wheel/82FDA895.png"
  },
+ "83034D82": {
+  "wheel": "SNES/wheel/83034D82.png"
+ },
  "83082ED9": {
   "wheel": "NDS/wheel/83082ED9.png"
  },
@@ -69557,6 +70158,9 @@
   "support-texture": "NES/support-texture/833B7077.png",
   "wheel": "NES/wheel/833B7077.png"
  },
+ "834055A7": {
+  "wheel": "SNES/wheel/834055A7.png"
+ },
  "834091BA": {
   "support-texture": "GBC/support-texture/834091BA.png",
   "wheel": "GBC/wheel/834091BA.png",
@@ -69710,6 +70314,9 @@
  "838574D1": {
   "support-texture": "SMS/support-texture/838574D1.png"
  },
+ "8385BBF4": {
+  "support-texture": "SNES/support-texture/8385BBF4.png"
+ },
  "83878137": {
   "support-texture": "NDS/support-texture/83878137.png",
   "wheel": "NDS/wheel/83878137.png"
@@ -69724,6 +70331,10 @@
  "83926BD1": {
   "support-texture": "GG/support-texture/83926BD1.png",
   "wheel": "GG/wheel/83926BD1.png"
+ },
+ "839DC25A": {
+  "support-texture": "SNES/support-texture/839DC25A.png",
+  "wheel": "SNES/wheel/839DC25A.png"
  },
  "83A8A6C0": {
   "support-texture": "NDS/support-texture/83A8A6C0.png",
@@ -69818,6 +70429,9 @@
  "83DB5772": {
   "support-texture": "NGP/support-texture/83DB5772.png",
   "wheel": "NGP/wheel/83DB5772.png"
+ },
+ "83E1F844": {
+  "wheel": "SNES/wheel/83E1F844.png"
  },
  "83E29EA1": {
   "support-texture": "NES/support-texture/83E29EA1.png",
@@ -70081,6 +70695,12 @@
  "844A8BF7": {
   "support-texture": "NES/support-texture/844A8BF7.png"
  },
+ "844EB6F1": {
+  "wheel": "SNES/wheel/844EB6F1.png"
+ },
+ "844FC3DC": {
+  "wheel": "SNES/wheel/844FC3DC.png"
+ },
  "8451DC60": {
   "support-texture": "NES/support-texture/8451DC60.png",
   "wheel": "NES/wheel/8451DC60.png"
@@ -70191,6 +70811,9 @@
  "847232F6": {
   "support-texture": "NES/support-texture/847232F6.png",
   "wheel": "NES/wheel/847232F6.png"
+ },
+ "847355BA": {
+  "wheel": "SNES/wheel/847355BA.png"
  },
  "84767959": {
   "support-texture": "SNES/support-texture/84767959.png",
@@ -70412,6 +71035,10 @@
  "84D34CED": {
   "support-texture": "NES/support-texture/84D34CED.png",
   "wheel": "NES/wheel/84D34CED.png"
+ },
+ "84D46CA9": {
+  "support-texture": "SNES/support-texture/84D46CA9.png",
+  "wheel": "SNES/wheel/84D46CA9.png"
  },
  "84D50713": {
   "support-texture": "NES/support-texture/84D50713.png",
@@ -71170,6 +71797,9 @@
   "support-texture": "GG/support-texture/866C7113.png",
   "wheel": "GG/wheel/866C7113.png"
  },
+ "866ED6B4": {
+  "wheel": "SNES/wheel/866ED6B4.png"
+ },
  "866F3EBE": {
   "support-texture": "NES/support-texture/866F3EBE.png",
   "wheel": "NES/wheel/866F3EBE.png"
@@ -71332,6 +71962,12 @@
  "86B9664A": {
   "support-texture": "NES/support-texture/86B9664A.png"
  },
+ "86BB53E5": {
+  "wheel": "SNES/wheel/86BB53E5.png"
+ },
+ "86BFB8B7": {
+  "wheel": "SNES/wheel/86BFB8B7.png"
+ },
  "86C071F1": {
   "support-texture": "NDS/support-texture/86C071F1.png",
   "wheel": "NDS/wheel/86C071F1.png"
@@ -71367,6 +72003,10 @@
    "ground": "5d6071",
    "sure": false
   }
+ },
+ "86C8457B": {
+  "support-texture": "SNES/support-texture/86C8457B.png",
+  "wheel": "SNES/wheel/86C8457B.png"
  },
  "86D04BFB": {
   "support-texture": "GB/support-texture/86D04BFB.png",
@@ -71866,6 +72506,9 @@
    "sure": true
   }
  },
+ "87C888B8": {
+  "wheel": "SNES/wheel/87C888B8.png"
+ },
  "87CE29F5": {
   "support-texture": "NES/support-texture/87CE29F5.png",
   "wheel": "NES/wheel/87CE29F5.png"
@@ -71899,6 +72542,9 @@
  "87DEAAD5": {
   "support-texture": "NDS/support-texture/87DEAAD5.png",
   "wheel": "NDS/wheel/87DEAAD5.png"
+ },
+ "87E00C95": {
+  "wheel": "SNES/wheel/87E00C95.png"
  },
  "87E018BE": {
   "support-texture": "GB/support-texture/87E018BE.png",
@@ -72184,6 +72830,10 @@
  },
  "88462FFE": {
   "support-texture": "NDS/support-texture/88462FFE.png"
+ },
+ "8847DE16": {
+  "support-texture": "SNES/support-texture/8847DE16.png",
+  "wheel": "SNES/wheel/8847DE16.png"
  },
  "884E6A7B": {
   "support-texture": "NDS/support-texture/884E6A7B.png",
@@ -72577,6 +73227,9 @@
    "ground": "28589f",
    "sure": true
   }
+ },
+ "88FA31CC": {
+  "wheel": "SNES/wheel/88FA31CC.png"
  },
  "88FE3F31": {
   "support-texture": "GBA/support-texture/88FE3F31.png",
@@ -74561,6 +75214,10 @@
   "support-texture": "NES/support-texture/8C8D153E.png",
   "wheel": "NES/wheel/8C8D153E.png"
  },
+ "8C8E8778": {
+  "support-texture": "SNES/support-texture/8C8E8778.png",
+  "wheel": "SNES/wheel/8C8E8778.png"
+ },
  "8C9404E1": {
   "support-texture": "NES/support-texture/8C9404E1.png",
   "wheel": "NES/wheel/8C9404E1.png"
@@ -74719,6 +75376,9 @@
    "sure": false
   }
  },
+ "8CDD1054": {
+  "wheel": "SNES/wheel/8CDD1054.png"
+ },
  "8CE3504C": {
   "support-texture": "NES/support-texture/8CE3504C.png",
   "wheel": "NES/wheel/8CE3504C.png"
@@ -74832,6 +75492,9 @@
  "8D1E61B6": {
   "support-texture": "NDS/support-texture/8D1E61B6.png",
   "wheel": "NDS/wheel/8D1E61B6.png"
+ },
+ "8D201681": {
+  "wheel": "SNES/wheel/8D201681.png"
  },
  "8D20A6D4": {
   "support-texture": "GB/support-texture/8D20A6D4.png",
@@ -75360,6 +76023,9 @@
    "sure": true
   }
  },
+ "8DF9D92E": {
+  "wheel": "SNES/wheel/8DF9D92E.png"
+ },
  "8DFB7A2F": {
   "support-texture": "GBA/support-texture/8DFB7A2F.png",
   "wheel": "GBA/wheel/8DFB7A2F.png",
@@ -75430,6 +76096,9 @@
  "8E13A21B": {
   "support-texture": "NDS/support-texture/8E13A21B.png",
   "wheel": "NDS/wheel/8E13A21B.png"
+ },
+ "8E150196": {
+  "wheel": "SNES/wheel/8E150196.png"
  },
  "8E1694D2": {
   "support-texture": "NDS/support-texture/8E1694D2.png",
@@ -75714,6 +76383,9 @@
  "8EB65028": {
   "support-texture": "NDS/support-texture/8EB65028.png",
   "wheel": "NDS/wheel/8EB65028.png"
+ },
+ "8EBB392D": {
+  "wheel": "SNES/wheel/8EBB392D.png"
  },
  "8EBD1223": {
   "support-texture": "SNES/support-texture/8EBD1223.png",
@@ -76417,6 +77089,9 @@
   "support-texture": "SNES/support-texture/8FCBE2F3.png",
   "wheel": "SNES/wheel/8FCBE2F3.png"
  },
+ "8FCC8355": {
+  "wheel": "SNES/wheel/8FCC8355.png"
+ },
  "8FCDF69C": {
   "support-texture": "GBA/support-texture/8FCDF69C.png",
   "wheel": "GBA/wheel/8FCDF69C.png",
@@ -76672,6 +77347,9 @@
  "904123CF": {
   "support-texture": "NDS/support-texture/904123CF.png",
   "wheel": "NDS/wheel/904123CF.png"
+ },
+ "90435BFA": {
+  "wheel": "SNES/wheel/90435BFA.png"
  },
  "904663AF": {
   "support-texture": "GBC/support-texture/904663AF.png",
@@ -76937,6 +77615,9 @@
    "sure": true
   }
  },
+ "90CD65C8": {
+  "wheel": "SNES/wheel/90CD65C8.png"
+ },
  "90D0FAC0": {
   "support-texture": "SNES/support-texture/90D0FAC0.png",
   "wheel": "SNES/wheel/90D0FAC0.png"
@@ -76954,6 +77635,9 @@
  "90D5F16B": {
   "support-texture": "SMS/support-texture/90D5F16B.png",
   "wheel": "SMS/wheel/90D5F16B.png"
+ },
+ "90D74DEB": {
+  "wheel": "SNES/wheel/90D74DEB.png"
  },
  "90D759E2": {
   "support-texture": "GBA/support-texture/90D759E2.png",
@@ -77303,6 +77987,10 @@
  "9169B147": {
   "support-texture": "NDS/support-texture/9169B147.png",
   "wheel": "NDS/wheel/9169B147.png"
+ },
+ "916D3811": {
+  "support-texture": "SNES/support-texture/916D3811.png",
+  "wheel": "SNES/wheel/916D3811.png"
  },
  "916DB9D5": {
   "support-texture": "GBA/support-texture/916DB9D5.png",
@@ -77962,6 +78650,9 @@
    "sure": false
   }
  },
+ "927BA7C2": {
+  "wheel": "SNES/wheel/927BA7C2.png"
+ },
  "9281E909": {
   "support-texture": "NDS/support-texture/9281E909.png",
   "wheel": "NDS/wheel/9281E909.png"
@@ -78165,6 +78856,9 @@
  "92FBF7FB": {
   "support-texture": "WS/support-texture/92FBF7FB.png",
   "wheel": "WS/wheel/92FBF7FB.png"
+ },
+ "92FC8ECA": {
+  "wheel": "SNES/wheel/92FC8ECA.png"
  },
  "92FDB8D6": {
   "support-texture": "GBA/support-texture/92FDB8D6.png",
@@ -78581,6 +79275,10 @@
    "sure": false
   }
  },
+ "93ED1BF7": {
+  "support-texture": "SNES/support-texture/93ED1BF7.png",
+  "wheel": "SNES/wheel/93ED1BF7.png"
+ },
  "93F188D2": {
   "support-texture": "NDS/support-texture/93F188D2.png",
   "wheel": "NDS/wheel/93F188D2.png"
@@ -78991,6 +79689,10 @@
  "9490046A": {
   "support-texture": "NES/support-texture/9490046A.png",
   "wheel": "NES/wheel/9490046A.png"
+ },
+ "9491AE73": {
+  "support-texture": "SNES/support-texture/9491AE73.png",
+  "wheel": "SNES/wheel/9491AE73.png"
  },
  "94945B50": {
   "support-texture": "SNES/support-texture/94945B50.png",
@@ -79540,6 +80242,10 @@
  "958E7C94": {
   "wheel": "NDS/wheel/958E7C94.png"
  },
+ "958F6CBB": {
+  "support-texture": "SNES/support-texture/958F6CBB.png",
+  "wheel": "SNES/wheel/958F6CBB.png"
+ },
  "9590E91C": {
   "support-texture": "NDS/support-texture/9590E91C.png",
   "wheel": "NDS/wheel/9590E91C.png"
@@ -79810,6 +80516,10 @@
  "95F90DEC": {
   "support-texture": "TG16/support-texture/95F90DEC.png",
   "wheel": "TG16/wheel/95F90DEC.png"
+ },
+ "96012305": {
+  "support-texture": "SNES/support-texture/96012305.png",
+  "wheel": "SNES/wheel/96012305.png"
  },
  "9601507C": {
   "support-texture": "NES/support-texture/9601507C.png",
@@ -80223,6 +80933,9 @@
   "support-texture": "SNES/support-texture/96A4D1C0.png",
   "wheel": "SNES/wheel/96A4D1C0.png"
  },
+ "96AD9DC1": {
+  "wheel": "SNES/wheel/96AD9DC1.png"
+ },
  "96AF60F3": {
   "support-texture": "GBA/support-texture/96AF60F3.png",
   "wheel": "GBA/wheel/96AF60F3.png",
@@ -80442,6 +81155,9 @@
   "support-texture": "SNES/support-texture/971E74BA.png",
   "wheel": "SNES/wheel/971E74BA.png"
  },
+ "971FCC29": {
+  "wheel": "SNES/wheel/971FCC29.png"
+ },
  "97280455": {
   "support-texture": "GBC/support-texture/97280455.png",
   "look": {
@@ -80589,6 +81305,9 @@
    "sure": false
   }
  },
+ "97546D16": {
+  "wheel": "SNES/wheel/97546D16.png"
+ },
  "975766D5": {
   "support-texture": "SNES/support-texture/975766D5.png",
   "wheel": "SNES/wheel/975766D5.png"
@@ -80711,6 +81430,9 @@
  "97A3CF4A": {
   "support-texture": "NDS/support-texture/97A3CF4A.png",
   "wheel": "NDS/wheel/97A3CF4A.png"
+ },
+ "97A68E79": {
+  "wheel": "SNES/wheel/97A68E79.png"
  },
  "97AC4BD0": {
   "support-texture": "NES/support-texture/97AC4BD0.png",
@@ -82359,6 +83081,9 @@
   "support-texture": "SNES/support-texture/9B040C00.png",
   "wheel": "SNES/wheel/9B040C00.png"
  },
+ "9B0A441C": {
+  "wheel": "SNES/wheel/9B0A441C.png"
+ },
  "9B12E0DD": {
   "support-texture": "NDS/support-texture/9B12E0DD.png",
   "wheel": "NDS/wheel/9B12E0DD.png"
@@ -82691,6 +83416,10 @@
  },
  "9BBEC1C3": {
   "support-texture": "NDS/support-texture/9BBEC1C3.png"
+ },
+ "9BC46E7B": {
+  "support-texture": "SNES/support-texture/9BC46E7B.png",
+  "wheel": "SNES/wheel/9BC46E7B.png"
  },
  "9BC63F27": {
   "support-texture": "NGP/support-texture/9BC63F27.png",
@@ -83109,6 +83838,9 @@
   "support-texture": "WS/support-texture/9C98D97D.png",
   "wheel": "WS/wheel/9C98D97D.png"
  },
+ "9C9F3CF5": {
+  "wheel": "SNES/wheel/9C9F3CF5.png"
+ },
  "9CA7E970": {
   "support-texture": "NES/support-texture/9CA7E970.png",
   "wheel": "NES/wheel/9CA7E970.png"
@@ -83183,6 +83915,9 @@
  "9CC48AEE": {
   "wheel": "NDS/wheel/9CC48AEE.png"
  },
+ "9CC5CEA1": {
+  "wheel": "SNES/wheel/9CC5CEA1.png"
+ },
  "9CC71616": {
   "support-texture": "NDS/support-texture/9CC71616.png",
   "wheel": "NDS/wheel/9CC71616.png"
@@ -83229,6 +83964,9 @@
  "9CDBB2F8": {
   "support-texture": "SNES/support-texture/9CDBB2F8.png",
   "wheel": "SNES/wheel/9CDBB2F8.png"
+ },
+ "9CDE21D5": {
+  "wheel": "SNES/wheel/9CDE21D5.png"
  },
  "9CE3C278": {
   "support-texture": "NES/support-texture/9CE3C278.png",
@@ -83748,6 +84486,9 @@
    "sure": true
   }
  },
+ "9DEF9C5F": {
+  "wheel": "SNES/wheel/9DEF9C5F.png"
+ },
  "9DEFA5A9": {
   "support-texture": "NES/support-texture/9DEFA5A9.png",
   "wheel": "NES/wheel/9DEFA5A9.png"
@@ -84021,6 +84762,9 @@
   "support-texture": "NES/support-texture/9E62D810.png",
   "wheel": "NES/wheel/9E62D810.png"
  },
+ "9E65076A": {
+  "wheel": "SNES/wheel/9E65076A.png"
+ },
  "9E6A60E9": {
   "support-texture": "SNES/support-texture/9E6A60E9.png",
   "wheel": "SNES/wheel/9E6A60E9.png"
@@ -84151,6 +84895,9 @@
  "9EA4AD6F": {
   "support-texture": "SNES/support-texture/9EA4AD6F.png",
   "wheel": "SNES/wheel/9EA4AD6F.png"
+ },
+ "9EA79162": {
+  "wheel": "SNES/wheel/9EA79162.png"
  },
  "9EA7BE1E": {
   "support-texture": "NES/support-texture/9EA7BE1E.png",
@@ -84301,6 +85048,10 @@
    "ground": "10161a",
    "sure": false
   }
+ },
+ "9EDF5E3A": {
+  "support-texture": "SNES/support-texture/9EDF5E3A.png",
+  "wheel": "SNES/wheel/9EDF5E3A.png"
  },
  "9EE11027": {
   "support-texture": "NES/support-texture/9EE11027.png"
@@ -86707,6 +87458,9 @@
   "support-texture": "NES/support-texture/A35F0711.png",
   "wheel": "NES/wheel/A35F0711.png"
  },
+ "A35F7C27": {
+  "wheel": "SNES/wheel/A35F7C27.png"
+ },
  "A361B5E5": {
   "support-texture": "NES/support-texture/A361B5E5.png"
  },
@@ -87917,6 +88671,9 @@
   "support-texture": "SNES/support-texture/A5C0045E.png",
   "wheel": "SNES/wheel/A5C0045E.png"
  },
+ "A5C0F4ED": {
+  "wheel": "SNES/wheel/A5C0F4ED.png"
+ },
  "A5C114B1": {
   "support-texture": "NDS/support-texture/A5C114B1.png",
   "wheel": "NDS/wheel/A5C114B1.png"
@@ -88449,6 +89206,9 @@
   "support-texture": "SMS/support-texture/A6BF8F9E.png",
   "wheel": "SMS/wheel/A6BF8F9E.png"
  },
+ "A6C485B0": {
+  "wheel": "SNES/wheel/A6C485B0.png"
+ },
  "A6C98122": {
   "support-texture": "GB/support-texture/A6C98122.png",
   "wheel": "GB/wheel/A6C98122.png",
@@ -88802,6 +89562,9 @@
    "sure": false
   }
  },
+ "A760F908": {
+  "wheel": "SNES/wheel/A760F908.png"
+ },
  "A7612D61": {
   "support-texture": "NDS/support-texture/A7612D61.png",
   "wheel": "NDS/wheel/A7612D61.png"
@@ -89061,6 +89824,9 @@
  "A7D31544": {
   "support-texture": "SNES/support-texture/A7D31544.png",
   "wheel": "SNES/wheel/A7D31544.png"
+ },
+ "A7D3DE42": {
+  "wheel": "SNES/wheel/A7D3DE42.png"
  },
  "A7D43783": {
   "support-texture": "NES/support-texture/A7D43783.png",
@@ -89776,6 +90542,10 @@
  "A9451981": {
   "support-texture": "NES/support-texture/A9451981.png",
   "wheel": "NES/wheel/A9451981.png"
+ },
+ "A94854AD": {
+  "support-texture": "SNES/support-texture/A94854AD.png",
+  "wheel": "SNES/wheel/A94854AD.png"
  },
  "A949E7B3": {
   "support-texture": "NES/support-texture/A949E7B3.png",
@@ -90501,6 +91271,9 @@
    "sure": false
   }
  },
+ "AA934596": {
+  "wheel": "SNES/wheel/AA934596.png"
+ },
  "AA93F2D2": {
   "support-texture": "NDS/support-texture/AA93F2D2.png"
  },
@@ -90552,6 +91325,9 @@
    "ground": "040101",
    "sure": false
   }
+ },
+ "AAABF052": {
+  "wheel": "SNES/wheel/AAABF052.png"
  },
  "AAB1F63D": {
   "support-texture": "NDS/support-texture/AAB1F63D.png",
@@ -90880,6 +91656,9 @@
   "support-texture": "NES/support-texture/AB48F25C.png",
   "wheel": "NES/wheel/AB48F25C.png"
  },
+ "AB4A85A8": {
+  "wheel": "SNES/wheel/AB4A85A8.png"
+ },
  "AB4BF415": {
   "support-texture": "NDS/support-texture/AB4BF415.png",
   "wheel": "NDS/wheel/AB4BF415.png"
@@ -91031,6 +91810,9 @@
  "AB914373": {
   "support-texture": "NES/support-texture/AB914373.png",
   "wheel": "NES/wheel/AB914373.png"
+ },
+ "AB92D142": {
+  "wheel": "SNES/wheel/AB92D142.png"
  },
  "AB98D34D": {
   "support-texture": "NDS/support-texture/AB98D34D.png",
@@ -91339,6 +92121,9 @@
   "support-texture": "NES/support-texture/AC0615F9.png",
   "wheel": "NES/wheel/AC0615F9.png"
  },
+ "AC096DE4": {
+  "wheel": "SNES/wheel/AC096DE4.png"
+ },
  "AC0A21AF": {
   "support-texture": "NDS/support-texture/AC0A21AF.png"
  },
@@ -91597,6 +92382,9 @@
  "ACCB5950": {
   "support-texture": "SNES/support-texture/ACCB5950.png",
   "wheel": "SNES/wheel/ACCB5950.png"
+ },
+ "ACCCA7B6": {
+  "wheel": "SNES/wheel/ACCCA7B6.png"
  },
  "ACD20BD8": {
   "support-texture": "NES/support-texture/ACD20BD8.png",
@@ -92212,6 +93000,9 @@
  "AE000914": {
   "support-texture": "NDS/support-texture/AE000914.png",
   "wheel": "NDS/wheel/AE000914.png"
+ },
+ "AE00616D": {
+  "wheel": "SNES/wheel/AE00616D.png"
  },
  "AE009E20": {
   "support-texture": "NDS/support-texture/AE009E20.png",
@@ -94102,6 +94893,10 @@
   "support-texture": "SNES/support-texture/B1640D61.png",
   "wheel": "SNES/wheel/B1640D61.png"
  },
+ "B166C00B": {
+  "support-texture": "SNES/support-texture/B166C00B.png",
+  "wheel": "SNES/wheel/B166C00B.png"
+ },
  "B1686472": {
   "support-texture": "NES/support-texture/B1686472.png",
   "wheel": "NES/wheel/B1686472.png"
@@ -94502,6 +95297,9 @@
  "B2275405": {
   "wheel": "NDS/wheel/B2275405.png"
  },
+ "B227CF07": {
+  "wheel": "SNES/wheel/B227CF07.png"
+ },
  "B22AD7AE": {
   "support-texture": "SNES/support-texture/B22AD7AE.png",
   "wheel": "SNES/wheel/B22AD7AE.png"
@@ -94597,6 +95395,9 @@
    "ground": "81bec8",
    "sure": false
   }
+ },
+ "B2550AFB": {
+  "wheel": "SNES/wheel/B2550AFB.png"
  },
  "B2592EAE": {
   "support-texture": "SNES/support-texture/B2592EAE.png",
@@ -95081,6 +95882,9 @@
    "sure": true
   }
  },
+ "B34BBC5F": {
+  "wheel": "SNES/wheel/B34BBC5F.png"
+ },
  "B350BEDF": {
   "support-texture": "GB/support-texture/B350BEDF.png",
   "wheel": "GB/wheel/B350BEDF.png",
@@ -95312,6 +96116,9 @@
    "ground": "1c1c2e",
    "sure": false
   }
+ },
+ "B3CC6E6A": {
+  "wheel": "SNES/wheel/B3CC6E6A.png"
  },
  "B3CD103E": {
   "support-texture": "SNES/support-texture/B3CD103E.png",
@@ -95812,6 +96619,9 @@
  "B4E18158": {
   "support-texture": "NDS/support-texture/B4E18158.png"
  },
+ "B4E8484D": {
+  "wheel": "SNES/wheel/B4E8484D.png"
+ },
  "B4E84AC0": {
   "support-texture": "NES/support-texture/B4E84AC0.png",
   "wheel": "NES/wheel/B4E84AC0.png"
@@ -95885,6 +96695,9 @@
  "B4FB7E98": {
   "support-texture": "NES/support-texture/B4FB7E98.png",
   "wheel": "NES/wheel/B4FB7E98.png"
+ },
+ "B4FCE362": {
+  "wheel": "SNES/wheel/B4FCE362.png"
  },
  "B4FD7AFF": {
   "support-texture": "SNES/support-texture/B4FD7AFF.png",
@@ -96028,6 +96841,9 @@
   "support-texture": "NES/support-texture/B51DA74C.png",
   "wheel": "NES/wheel/B51DA74C.png"
  },
+ "B51FE739": {
+  "wheel": "SNES/wheel/B51FE739.png"
+ },
  "B5213253": {
   "support-texture": "GBA/support-texture/B5213253.png",
   "wheel": "GBA/wheel/B5213253.png",
@@ -96106,6 +96922,9 @@
  "B53E2D79": {
   "support-texture": "NDS/support-texture/B53E2D79.png",
   "wheel": "NDS/wheel/B53E2D79.png"
+ },
+ "B53F2E73": {
+  "wheel": "SNES/wheel/B53F2E73.png"
  },
  "B5403031": {
   "support-texture": "NDS/support-texture/B5403031.png",
@@ -96516,6 +97335,9 @@
   "support-texture": "SNES/support-texture/B5FBAD04.png",
   "wheel": "SNES/wheel/B5FBAD04.png"
  },
+ "B5FD446D": {
+  "wheel": "SNES/wheel/B5FD446D.png"
+ },
  "B5FF39DC": {
   "support-texture": "GBA/support-texture/B5FF39DC.png",
   "wheel": "GBA/wheel/B5FF39DC.png",
@@ -96571,6 +97393,9 @@
  "B61D8ADA": {
   "support-texture": "NDS/support-texture/B61D8ADA.png",
   "wheel": "NDS/wheel/B61D8ADA.png"
+ },
+ "B61E7882": {
+  "wheel": "SNES/wheel/B61E7882.png"
  },
  "B61F99D4": {
   "support-texture": "GBA/support-texture/B61F99D4.png",
@@ -97170,6 +97995,9 @@
  "B72C9FFD": {
   "support-texture": "NDS/support-texture/B72C9FFD.png"
  },
+ "B72CBED2": {
+  "wheel": "SNES/wheel/B72CBED2.png"
+ },
  "B731BB80": {
   "support-texture": "GG/support-texture/B731BB80.png",
   "wheel": "GG/wheel/B731BB80.png"
@@ -97347,6 +98175,10 @@
  "B7986A11": {
   "wheel": "NDS/wheel/B7986A11.png"
  },
+ "B79E7B7B": {
+  "support-texture": "SNES/support-texture/B79E7B7B.png",
+  "wheel": "SNES/wheel/B79E7B7B.png"
+ },
  "B79F8617": {
   "support-texture": "NES/support-texture/B79F8617.png",
   "wheel": "NES/wheel/B79F8617.png"
@@ -97449,6 +98281,9 @@
    "sure": false
   }
  },
+ "B7EA45DF": {
+  "wheel": "SNES/wheel/B7EA45DF.png"
+ },
  "B7F022B9": {
   "support-texture": "GBA/support-texture/B7F022B9.png",
   "wheel": "GBA/wheel/B7F022B9.png",
@@ -97472,6 +98307,9 @@
    "ground": "040304",
    "sure": true
   }
+ },
+ "B7F524AA": {
+  "wheel": "SNES/wheel/B7F524AA.png"
  },
  "B7F5CED2": {
   "support-texture": "GB/support-texture/B7F5CED2.png",
@@ -97712,6 +98550,10 @@
   "support-texture": "NES/support-texture/B86A2328.png",
   "wheel": "NES/wheel/B86A2328.png"
  },
+ "B86DD6A2": {
+  "support-texture": "SNES/support-texture/B86DD6A2.png",
+  "wheel": "SNES/wheel/B86DD6A2.png"
+ },
  "B86E210D": {
   "support-texture": "NDS/support-texture/B86E210D.png"
  },
@@ -97770,6 +98612,10 @@
  "B88D9BC2": {
   "support-texture": "NES/support-texture/B88D9BC2.png",
   "wheel": "NES/wheel/B88D9BC2.png"
+ },
+ "B88F7404": {
+  "support-texture": "SNES/support-texture/B88F7404.png",
+  "wheel": "SNES/wheel/B88F7404.png"
  },
  "B8947B22": {
   "support-texture": "NES/support-texture/B8947B22.png",
@@ -97848,6 +98694,9 @@
  "B8B26CE0": {
   "support-texture": "NES/support-texture/B8B26CE0.png",
   "wheel": "NES/wheel/B8B26CE0.png"
+ },
+ "B8B4E75A": {
+  "wheel": "SNES/wheel/B8B4E75A.png"
  },
  "B8BE82C2": {
   "support-texture": "SNES/support-texture/B8BE82C2.png",
@@ -97943,6 +98792,9 @@
   "support-texture": "NES/support-texture/B8F3BA64.png",
   "wheel": "NES/wheel/B8F3BA64.png"
  },
+ "B8F4480B": {
+  "wheel": "SNES/wheel/B8F4480B.png"
+ },
  "B8F5F846": {
   "support-texture": "SNES/support-texture/B8F5F846.png",
   "wheel": "SNES/wheel/B8F5F846.png"
@@ -97950,6 +98802,10 @@
  "B8F98F79": {
   "support-texture": "NDS/support-texture/B8F98F79.png",
   "wheel": "NDS/wheel/B8F98F79.png"
+ },
+ "B8FAA3F5": {
+  "support-texture": "SNES/support-texture/B8FAA3F5.png",
+  "wheel": "SNES/wheel/B8FAA3F5.png"
  },
  "B8FC7F98": {
   "support-texture": "NES/support-texture/B8FC7F98.png",
@@ -98444,6 +99300,9 @@
  "B9A9673B": {
   "support-texture": "NDS/support-texture/B9A9673B.png",
   "wheel": "NDS/wheel/B9A9673B.png"
+ },
+ "B9A968FF": {
+  "wheel": "SNES/wheel/B9A968FF.png"
  },
  "B9A9EB9A": {
   "support-texture": "NES/support-texture/B9A9EB9A.png",
@@ -99138,6 +99997,9 @@
   "support-texture": "SMS/support-texture/BAE75805.png",
   "wheel": "SMS/wheel/BAE75805.png"
  },
+ "BAE762A4": {
+  "wheel": "SNES/wheel/BAE762A4.png"
+ },
  "BAE9CECC": {
   "support-texture": "TG16/support-texture/BAE9CECC.png",
   "wheel": "TG16/wheel/BAE9CECC.png"
@@ -99439,6 +100301,9 @@
  },
  "BB7C0C5B": {
   "support-texture": "NDS/support-texture/BB7C0C5B.png"
+ },
+ "BB7F10D4": {
+  "wheel": "SNES/wheel/BB7F10D4.png"
  },
  "BB82460A": {
   "support-texture": "GBA/support-texture/BB82460A.png",
@@ -99887,6 +100752,9 @@
  },
  "BC4737A3": {
   "support-texture": "Lynx/support-texture/BC4737A3.png"
+ },
+ "BC49F827": {
+  "wheel": "SNES/wheel/BC49F827.png"
  },
  "BC4AFA6F": {
   "support-texture": "NDS/support-texture/BC4AFA6F.png",
@@ -100367,6 +101235,9 @@
  "BD64F8D2": {
   "support-texture": "NES/support-texture/BD64F8D2.png",
   "wheel": "NES/wheel/BD64F8D2.png"
+ },
+ "BD681869": {
+  "wheel": "SNES/wheel/BD681869.png"
  },
  "BD6C180B": {
   "support-texture": "NES/support-texture/BD6C180B.png",
@@ -102175,6 +103046,9 @@
  "C0C7E20F": {
   "wheel": "NDS/wheel/C0C7E20F.png"
  },
+ "C0C90A80": {
+  "wheel": "SNES/wheel/C0C90A80.png"
+ },
  "C0CB5ADD": {
   "support-texture": "TG16/support-texture/C0CB5ADD.png",
   "wheel": "TG16/wheel/C0CB5ADD.png"
@@ -102276,6 +103150,9 @@
    "ground": "f7f7f6",
    "sure": true
   }
+ },
+ "C0F38B87": {
+  "wheel": "SNES/wheel/C0F38B87.png"
  },
  "C0F3CE7E": {
   "support-texture": "SMS/support-texture/C0F3CE7E.png",
@@ -102456,6 +103333,10 @@
  "C15A2B45": {
   "support-texture": "TG16/support-texture/C15A2B45.png",
   "wheel": "TG16/wheel/C15A2B45.png"
+ },
+ "C15F835F": {
+  "support-texture": "SNES/support-texture/C15F835F.png",
+  "wheel": "SNES/wheel/C15F835F.png"
  },
  "C16162CB": {
   "support-texture": "NES/support-texture/C16162CB.png",
@@ -102786,6 +103667,9 @@
    "sure": false
   }
  },
+ "C1F43542": {
+  "wheel": "SNES/wheel/C1F43542.png"
+ },
  "C1F68C7A": {
   "support-texture": "SNES/support-texture/C1F68C7A.png",
   "wheel": "SNES/wheel/C1F68C7A.png"
@@ -102959,6 +103843,9 @@
   "support-texture": "NES/support-texture/C25041C0.png",
   "wheel": "NES/wheel/C25041C0.png"
  },
+ "C251D4FA": {
+  "support-texture": "SNES/support-texture/C251D4FA.png"
+ },
  "C2531D36": {
   "support-texture": "GBC/support-texture/C2531D36.png",
   "wheel": "GBC/wheel/C2531D36.png",
@@ -103045,6 +103932,9 @@
  "C285C7FF": {
   "support-texture": "SNES/support-texture/C285C7FF.png",
   "wheel": "SNES/wheel/C285C7FF.png"
+ },
+ "C28A5000": {
+  "wheel": "SNES/wheel/C28A5000.png"
  },
  "C28A80F6": {
   "support-texture": "SNES/support-texture/C28A80F6.png",
@@ -103175,6 +104065,9 @@
  "C2AF9926": {
   "support-texture": "NES/support-texture/C2AF9926.png",
   "wheel": "NES/wheel/C2AF9926.png"
+ },
+ "C2B6BA5B": {
+  "wheel": "SNES/wheel/C2B6BA5B.png"
  },
  "C2B94EEC": {
   "support-texture": "NDS/support-texture/C2B94EEC.png"
@@ -103873,6 +104766,9 @@
    "sure": false
   }
  },
+ "C3D76A56": {
+  "wheel": "SNES/wheel/C3D76A56.png"
+ },
  "C3D85EF6": {
   "support-texture": "GB/support-texture/C3D85EF6.png",
   "wheel": "GB/wheel/C3D85EF6.png",
@@ -104041,6 +104937,9 @@
  "C4353437": {
   "support-texture": "NDS/support-texture/C4353437.png",
   "wheel": "NDS/wheel/C4353437.png"
+ },
+ "C436031E": {
+  "wheel": "SNES/wheel/C436031E.png"
  },
  "C4387812": {
   "support-texture": "GBC/support-texture/C4387812.png",
@@ -104368,6 +105267,9 @@
    "sure": true
   }
  },
+ "C4D0046F": {
+  "wheel": "SNES/wheel/C4D0046F.png"
+ },
  "C4D09768": {
   "support-texture": "GB/support-texture/C4D09768.png",
   "wheel": "GB/wheel/C4D09768.png",
@@ -104672,9 +105574,15 @@
    "sure": true
   }
  },
+ "C55D01B8": {
+  "wheel": "SNES/wheel/C55D01B8.png"
+ },
  "C566C499": {
   "support-texture": "NES/support-texture/C566C499.png",
   "wheel": "NES/wheel/C566C499.png"
+ },
+ "C56B108E": {
+  "wheel": "SNES/wheel/C56B108E.png"
  },
  "C572CABE": {
   "support-texture": "NES/support-texture/C572CABE.png",
@@ -105408,6 +106316,9 @@
    "sure": true
   }
  },
+ "C6F54C8D": {
+  "wheel": "SNES/wheel/C6F54C8D.png"
+ },
  "C6F764EC": {
   "support-texture": "TG16/support-texture/C6F764EC.png",
   "wheel": "TG16/wheel/C6F764EC.png"
@@ -105439,6 +106350,9 @@
    "ground": "4dabf5",
    "sure": true
   }
+ },
+ "C702DA8A": {
+  "wheel": "SNES/wheel/C702DA8A.png"
  },
  "C7035800": {
   "support-texture": "NDS/support-texture/C7035800.png",
@@ -105572,6 +106486,10 @@
    "ground": "1a161b",
    "sure": false
   }
+ },
+ "C747FC3B": {
+  "support-texture": "SNES/support-texture/C747FC3B.png",
+  "wheel": "SNES/wheel/C747FC3B.png"
  },
  "C74F6BE5": {
   "support-texture": "NDS/support-texture/C74F6BE5.png",
@@ -105848,6 +106766,9 @@
  "C7DED988": {
   "support-texture": "SMS/support-texture/C7DED988.png",
   "wheel": "SMS/wheel/C7DED988.png"
+ },
+ "C7E1382D": {
+  "wheel": "SNES/wheel/C7E1382D.png"
  },
  "C7E3117B": {
   "support-texture": "NDS/support-texture/C7E3117B.png",
@@ -106154,6 +107075,9 @@
  "C87F6D09": {
   "wheel": "NDS/wheel/C87F6D09.png"
  },
+ "C8813EB9": {
+  "support-texture": "SNES/support-texture/C8813EB9.png"
+ },
  "C8823461": {
   "support-texture": "NDS/support-texture/C8823461.png",
   "wheel": "NDS/wheel/C8823461.png"
@@ -106285,6 +107209,9 @@
   "support-texture": "SNES/support-texture/C8A95814.png",
   "wheel": "SNES/wheel/C8A95814.png"
  },
+ "C8B081D9": {
+  "wheel": "SNES/wheel/C8B081D9.png"
+ },
  "C8B16293": {
   "support-texture": "NES/support-texture/C8B16293.png",
   "wheel": "NES/wheel/C8B16293.png"
@@ -106375,6 +107302,9 @@
    "sure": true
   }
  },
+ "C8CB0E7C": {
+  "wheel": "SNES/wheel/C8CB0E7C.png"
+ },
  "C8CDB4ED": {
   "support-texture": "GBA/support-texture/C8CDB4ED.png",
   "wheel": "GBA/wheel/C8CDB4ED.png",
@@ -106398,6 +107328,10 @@
    "ground": "a4b763",
    "sure": false
   }
+ },
+ "C8D54976": {
+  "support-texture": "SNES/support-texture/C8D54976.png",
+  "wheel": "SNES/wheel/C8D54976.png"
  },
  "C8D5E58B": {
   "support-texture": "NDS/support-texture/C8D5E58B.png",
@@ -106535,6 +107469,9 @@
    "ground": "f2322a",
    "sure": true
   }
+ },
+ "C90C8DBF": {
+  "wheel": "SNES/wheel/C90C8DBF.png"
  },
  "C90D9BE2": {
   "support-texture": "NES/support-texture/C90D9BE2.png",
@@ -107213,6 +108150,9 @@
   "support-texture": "SNES/support-texture/CA3CEB0A.png",
   "wheel": "SNES/wheel/CA3CEB0A.png"
  },
+ "CA3E54CA": {
+  "wheel": "SNES/wheel/CA3E54CA.png"
+ },
  "CA3F0B00": {
   "support-texture": "WS/support-texture/CA3F0B00.png",
   "wheel": "WS/wheel/CA3F0B00.png"
@@ -107633,6 +108573,9 @@
  "CAC6521F": {
   "support-texture": "SNES/support-texture/CAC6521F.png",
   "wheel": "SNES/wheel/CAC6521F.png"
+ },
+ "CACBEB09": {
+  "wheel": "SNES/wheel/CACBEB09.png"
  },
  "CACC06FB": {
   "support-texture": "TG16/support-texture/CACC06FB.png",
@@ -108261,6 +109204,9 @@
   "support-texture": "NES/support-texture/CBE235F9.png",
   "wheel": "NES/wheel/CBE235F9.png"
  },
+ "CBE9D3C8": {
+  "wheel": "SNES/wheel/CBE9D3C8.png"
+ },
  "CBFC0228": {
   "support-texture": "NDS/support-texture/CBFC0228.png",
   "wheel": "NDS/wheel/CBFC0228.png"
@@ -108272,6 +109218,10 @@
  "CC024EF0": {
   "support-texture": "NDS/support-texture/CC024EF0.png",
   "wheel": "NDS/wheel/CC024EF0.png"
+ },
+ "CC1707AC": {
+  "support-texture": "SNES/support-texture/CC1707AC.png",
+  "wheel": "SNES/wheel/CC1707AC.png"
  },
  "CC19768E": {
   "support-texture": "GB/support-texture/CC19768E.png",
@@ -108637,6 +109587,9 @@
  "CCF5A84F": {
   "support-texture": "NES/support-texture/CCF5A84F.png",
   "wheel": "NES/wheel/CCF5A84F.png"
+ },
+ "CCF8B8CD": {
+  "wheel": "SNES/wheel/CCF8B8CD.png"
  },
  "CCFD654F": {
   "support-texture": "GBA/support-texture/CCFD654F.png",
@@ -109313,6 +110266,9 @@
    "sure": false
   }
  },
+ "CE6A4D7F": {
+  "wheel": "SNES/wheel/CE6A4D7F.png"
+ },
  "CE6ADACF": {
   "support-texture": "GBA/support-texture/CE6ADACF.png",
   "wheel": "GBA/wheel/CE6ADACF.png",
@@ -109397,6 +110353,9 @@
  "CE863DBA": {
   "support-texture": "GG/support-texture/CE863DBA.png",
   "wheel": "GG/wheel/CE863DBA.png"
+ },
+ "CE88A4D6": {
+  "wheel": "SNES/wheel/CE88A4D6.png"
  },
  "CE8A00FF": {
   "support-texture": "NDS/support-texture/CE8A00FF.png",
@@ -110384,6 +111343,9 @@
   "support-texture": "SNES/support-texture/D0550624.png",
   "wheel": "SNES/wheel/D0550624.png"
  },
+ "D05B537C": {
+  "wheel": "SNES/wheel/D05B537C.png"
+ },
  "D05C8414": {
   "support-texture": "GBA/support-texture/D05C8414.png",
   "look": {
@@ -110527,6 +111489,9 @@
  "D0916BB6": {
   "support-texture": "NES/support-texture/D0916BB6.png",
   "wheel": "NES/wheel/D0916BB6.png"
+ },
+ "D09272F8": {
+  "wheel": "SNES/wheel/D09272F8.png"
  },
  "D09762FB": {
   "support-texture": "SNES/support-texture/D09762FB.png",
@@ -111291,6 +112256,9 @@
   "support-texture": "NES/support-texture/D1F8BDE2.png",
   "wheel": "NES/wheel/D1F8BDE2.png"
  },
+ "D1FE8598": {
+  "wheel": "SNES/wheel/D1FE8598.png"
+ },
  "D1FEC822": {
   "support-texture": "GBA/support-texture/D1FEC822.png",
   "wheel": "GBA/wheel/D1FEC822.png",
@@ -111435,6 +112403,10 @@
   "support-texture": "SMS/support-texture/D2417ED7.png",
   "wheel": "SMS/wheel/D2417ED7.png"
  },
+ "D24B604B": {
+  "support-texture": "SNES/support-texture/D24B604B.png",
+  "wheel": "SNES/wheel/D24B604B.png"
+ },
  "D24B806A": {
   "support-texture": "NES/support-texture/D24B806A.png",
   "wheel": "NES/wheel/D24B806A.png"
@@ -111473,6 +112445,9 @@
  "D2554270": {
   "support-texture": "SNES/support-texture/D2554270.png",
   "wheel": "SNES/wheel/D2554270.png"
+ },
+ "D255A537": {
+  "wheel": "SNES/wheel/D255A537.png"
  },
  "D256F6F7": {
   "support-texture": "GBA/support-texture/D256F6F7.png",
@@ -112220,6 +113195,9 @@
    "sure": false
   }
  },
+ "D3DEDFCC": {
+  "wheel": "SNES/wheel/D3DEDFCC.png"
+ },
  "D3DF606F": {
   "support-texture": "NDS/support-texture/D3DF606F.png",
   "wheel": "NDS/wheel/D3DF606F.png"
@@ -112335,6 +113313,10 @@
  },
  "D41D3D04": {
   "wheel": "NDS/wheel/D41D3D04.png"
+ },
+ "D42EA2E0": {
+  "support-texture": "SNES/support-texture/D42EA2E0.png",
+  "wheel": "SNES/wheel/D42EA2E0.png"
  },
  "D42EA2E3": {
   "support-texture": "NES/support-texture/D42EA2E3.png",
@@ -112972,6 +113954,9 @@
   "support-texture": "NES/support-texture/D520BA35.png",
   "wheel": "NES/wheel/D520BA35.png"
  },
+ "D521D521": {
+  "wheel": "SNES/wheel/D521D521.png"
+ },
  "D526D41B": {
   "wheel": "NDS/wheel/D526D41B.png"
  },
@@ -113222,6 +114207,9 @@
    "ground": "f5f4ed",
    "sure": true
   }
+ },
+ "D584AE5B": {
+  "wheel": "SNES/wheel/D584AE5B.png"
  },
  "D585AB23": {
   "support-texture": "GB/support-texture/D585AB23.png",
@@ -113717,6 +114705,9 @@
    "sure": false
   }
  },
+ "D665424A": {
+  "wheel": "SNES/wheel/D665424A.png"
+ },
  "D6680325": {
   "wheel": "NDS/wheel/D6680325.png"
  },
@@ -114014,6 +115005,10 @@
  "D6E57884": {
   "support-texture": "NES/support-texture/D6E57884.png",
   "wheel": "NES/wheel/D6E57884.png"
+ },
+ "D6E59847": {
+  "support-texture": "SNES/support-texture/D6E59847.png",
+  "wheel": "SNES/wheel/D6E59847.png"
  },
  "D6E76692": {
   "support-texture": "NDS/support-texture/D6E76692.png",
@@ -114373,6 +115368,10 @@
    "sure": false
   }
  },
+ "D770C34C": {
+  "support-texture": "SNES/support-texture/D770C34C.png",
+  "wheel": "SNES/wheel/D770C34C.png"
+ },
  "D770FF13": {
   "support-texture": "NES/support-texture/D770FF13.png",
   "wheel": "NES/wheel/D770FF13.png"
@@ -114681,6 +115680,9 @@
    "sure": false
   }
  },
+ "D81B85D7": {
+  "wheel": "SNES/wheel/D81B85D7.png"
+ },
  "D81C08FA": {
   "support-texture": "GB/support-texture/D81C08FA.png",
   "wheel": "GB/wheel/D81C08FA.png",
@@ -114748,6 +115750,10 @@
   "support-texture": "NES/support-texture/D8342B83.png",
   "wheel": "NES/wheel/D8342B83.png"
  },
+ "D834DF00": {
+  "support-texture": "SNES/support-texture/D834DF00.png",
+  "wheel": "SNES/wheel/D834DF00.png"
+ },
  "D8373DE6": {
   "support-texture": "TG16/support-texture/D8373DE6.png",
   "wheel": "TG16/wheel/D8373DE6.png"
@@ -114801,6 +115807,10 @@
    "ground": "e2ecf3",
    "sure": false
   }
+ },
+ "D8484292": {
+  "support-texture": "SNES/support-texture/D8484292.png",
+  "wheel": "SNES/wheel/D8484292.png"
  },
  "D849EE5A": {
   "support-texture": "NDS/support-texture/D849EE5A.png",
@@ -115162,6 +116172,9 @@
  "D91271E7": {
   "support-texture": "NDS/support-texture/D91271E7.png"
  },
+ "D9162EEF": {
+  "wheel": "SNES/wheel/D9162EEF.png"
+ },
  "D9190956": {
   "support-texture": "SMS/support-texture/D9190956.png",
   "wheel": "SMS/wheel/D9190956.png"
@@ -115179,6 +116192,9 @@
  "D91CF040": {
   "support-texture": "NDS/support-texture/D91CF040.png",
   "wheel": "NDS/wheel/D91CF040.png"
+ },
+ "D9206A33": {
+  "wheel": "SNES/wheel/D9206A33.png"
  },
  "D9259C78": {
   "support-texture": "Lynx/support-texture/D9259C78.png",
@@ -115815,6 +116831,9 @@
    "ground": "ab5136",
    "sure": false
   }
+ },
+ "DA3C8618": {
+  "wheel": "SNES/wheel/DA3C8618.png"
  },
  "DA3EBA32": {
   "support-texture": "NDS/support-texture/DA3EBA32.png",
@@ -116791,6 +117810,9 @@
  "DC32F872": {
   "support-texture": "NDS/support-texture/DC32F872.png",
   "wheel": "NDS/wheel/DC32F872.png"
+ },
+ "DC3354E8": {
+  "wheel": "SNES/wheel/DC3354E8.png"
  },
  "DC3359E6": {
   "support-texture": "NDS/support-texture/DC3359E6.png",
@@ -118178,6 +119200,9 @@
   "support-texture": "SNES/support-texture/DED53C64.png",
   "wheel": "SNES/wheel/DED53C64.png"
  },
+ "DEDB049D": {
+  "wheel": "SNES/wheel/DEDB049D.png"
+ },
  "DEDB2969": {
   "support-texture": "NES/support-texture/DEDB2969.png",
   "wheel": "NES/wheel/DEDB2969.png"
@@ -118558,6 +119583,10 @@
   "support-texture": "NDS/support-texture/DF8258D2.png",
   "wheel": "NDS/wheel/DF8258D2.png"
  },
+ "DF87EA3A": {
+  "support-texture": "SNES/support-texture/DF87EA3A.png",
+  "wheel": "SNES/wheel/DF87EA3A.png"
+ },
  "DF8B2B20": {
   "support-texture": "GB/support-texture/DF8B2B20.png",
   "wheel": "GB/wheel/DF8B2B20.png",
@@ -118752,6 +119781,9 @@
    "ground": "0a0708",
    "sure": true
   }
+ },
+ "DFD7B14D": {
+  "wheel": "SNES/wheel/DFD7B14D.png"
  },
  "DFDAB145": {
   "support-texture": "NES/support-texture/DFDAB145.png",
@@ -120256,6 +121288,9 @@
    "sure": false
   }
  },
+ "E2CF441B": {
+  "wheel": "SNES/wheel/E2CF441B.png"
+ },
  "E2D87EBF": {
   "support-texture": "NDS/support-texture/E2D87EBF.png",
   "wheel": "NDS/wheel/E2D87EBF.png"
@@ -120617,6 +121652,9 @@
   "support-texture": "NDS/support-texture/E391C0BA.png",
   "wheel": "NDS/wheel/E391C0BA.png"
  },
+ "E3983EA8": {
+  "wheel": "SNES/wheel/E3983EA8.png"
+ },
  "E3987C82": {
   "support-texture": "NDS/support-texture/E3987C82.png",
   "wheel": "NDS/wheel/E3987C82.png"
@@ -120624,6 +121662,10 @@
  "E3A03150": {
   "support-texture": "NDS/support-texture/E3A03150.png",
   "wheel": "NDS/wheel/E3A03150.png"
+ },
+ "E3A31FCF": {
+  "support-texture": "SNES/support-texture/E3A31FCF.png",
+  "wheel": "SNES/wheel/E3A31FCF.png"
  },
  "E3A8F653": {
   "support-texture": "NES/support-texture/E3A8F653.png",
@@ -121418,6 +122460,9 @@
    "sure": false
   }
  },
+ "E546B351": {
+  "wheel": "SNES/wheel/E546B351.png"
+ },
  "E54AF139": {
   "support-texture": "NDS/support-texture/E54AF139.png",
   "wheel": "NDS/wheel/E54AF139.png"
@@ -121609,6 +122654,9 @@
    "ground": "6689ad",
    "sure": false
   }
+ },
+ "E58EE3AD": {
+  "wheel": "SNES/wheel/E58EE3AD.png"
  },
  "E58EF9A2": {
   "support-texture": "GBA/support-texture/E58EF9A2.png",
@@ -121982,6 +123030,9 @@
    "sure": false
   }
  },
+ "E62FF3BC": {
+  "wheel": "SNES/wheel/E62FF3BC.png"
+ },
  "E6321562": {
   "support-texture": "NDS/support-texture/E6321562.png",
   "wheel": "NDS/wheel/E6321562.png"
@@ -122015,6 +123066,9 @@
   "support-texture": "NES/support-texture/E63DA7D2.png",
   "wheel": "NES/wheel/E63DA7D2.png"
  },
+ "E63EE3B1": {
+  "wheel": "SNES/wheel/E63EE3B1.png"
+ },
  "E6458212": {
   "support-texture": "TG16/support-texture/E6458212.png",
   "wheel": "TG16/wheel/E6458212.png"
@@ -122036,6 +123090,9 @@
    "ground": "d5843f",
    "sure": false
   }
+ },
+ "E64EA557": {
+  "wheel": "SNES/wheel/E64EA557.png"
  },
  "E64EE620": {
   "support-texture": "NDS/support-texture/E64EE620.png",
@@ -122194,6 +123251,9 @@
    "ground": "6a8f39",
    "sure": true
   }
+ },
+ "E6A2E0D8": {
+  "wheel": "SNES/wheel/E6A2E0D8.png"
  },
  "E6AF6D07": {
   "support-texture": "GBC/support-texture/E6AF6D07.png",
@@ -122363,6 +123423,9 @@
    "ground": "070506",
    "sure": false
   }
+ },
+ "E6E0FFB6": {
+  "wheel": "SNES/wheel/E6E0FFB6.png"
  },
  "E6E722C8": {
   "wheel": "GBC/wheel/E6E722C8.png"
@@ -122999,6 +124062,9 @@
    "sure": false
   }
  },
+ "E8190C48": {
+  "wheel": "SNES/wheel/E8190C48.png"
+ },
  "E819F868": {
   "wheel": "NDS/wheel/E819F868.png"
  },
@@ -123265,6 +124331,9 @@
  "E87190F1": {
   "support-texture": "TG16/support-texture/E87190F1.png",
   "wheel": "TG16/wheel/E87190F1.png"
+ },
+ "E87591FD": {
+  "wheel": "SNES/wheel/E87591FD.png"
  },
  "E8789C18": {
   "support-texture": "GBA/support-texture/E8789C18.png",
@@ -124837,6 +125906,9 @@
    "sure": true
   }
  },
+ "EAF6E2BB": {
+  "wheel": "SNES/wheel/EAF6E2BB.png"
+ },
  "EAF6E4F2": {
   "support-texture": "GBC/support-texture/EAF6E4F2.png",
   "wheel": "GBC/wheel/EAF6E4F2.png",
@@ -125231,6 +126303,9 @@
    "ground": "dfdee3",
    "sure": false
   }
+ },
+ "EBD10202": {
+  "wheel": "SNES/wheel/EBD10202.png"
  },
  "EBD3E2B4": {
   "support-texture": "NDS/support-texture/EBD3E2B4.png"
@@ -125886,6 +126961,9 @@
  "ED0C8E89": {
   "support-texture": "NDS/support-texture/ED0C8E89.png"
  },
+ "ED1108B5": {
+  "wheel": "SNES/wheel/ED1108B5.png"
+ },
  "ED12BE6C": {
   "support-texture": "GB/support-texture/ED12BE6C.png",
   "wheel": "GB/wheel/ED12BE6C.png",
@@ -126537,6 +127615,9 @@
   "support-texture": "SNES/support-texture/EE6534B5.png",
   "wheel": "SNES/wheel/EE6534B5.png"
  },
+ "EE6BFCD8": {
+  "wheel": "SNES/wheel/EE6BFCD8.png"
+ },
  "EE6F5188": {
   "support-texture": "GBC/support-texture/EE6F5188.png",
   "wheel": "GBC/wheel/EE6F5188.png"
@@ -126609,6 +127690,9 @@
  "EE8879D5": {
   "support-texture": "NES/support-texture/EE8879D5.png",
   "wheel": "NES/wheel/EE8879D5.png"
+ },
+ "EE893616": {
+  "wheel": "SNES/wheel/EE893616.png"
  },
  "EE91F2A7": {
   "support-texture": "NES/support-texture/EE91F2A7.png",
@@ -126937,6 +128021,9 @@
    "ground": "5072ab",
    "sure": true
   }
+ },
+ "EF158E29": {
+  "wheel": "SNES/wheel/EF158E29.png"
  },
  "EF15F4C3": {
   "support-texture": "SNES/support-texture/EF15F4C3.png",
@@ -127442,6 +128529,10 @@
   "support-texture": "NDS/support-texture/EFFC24A2.png",
   "wheel": "NDS/wheel/EFFC24A2.png"
  },
+ "F002D4F7": {
+  "support-texture": "SNES/support-texture/F002D4F7.png",
+  "wheel": "SNES/wheel/F002D4F7.png"
+ },
  "F007DFE1": {
   "support-texture": "GBA/support-texture/F007DFE1.png",
   "wheel": "GBA/wheel/F007DFE1.png",
@@ -127501,6 +128592,10 @@
    "ground": "cc9b29",
    "sure": true
   }
+ },
+ "F01EEB07": {
+  "support-texture": "SNES/support-texture/F01EEB07.png",
+  "wheel": "SNES/wheel/F01EEB07.png"
  },
  "F0202E26": {
   "support-texture": "SNES/support-texture/F0202E26.png",
@@ -128187,6 +129282,9 @@
    "sure": false
   }
  },
+ "F12266BC": {
+  "wheel": "SNES/wheel/F12266BC.png"
+ },
  "F1270406": {
   "support-texture": "SNES/support-texture/F1270406.png",
   "wheel": "SNES/wheel/F1270406.png"
@@ -128498,6 +129596,9 @@
  "F1DCE2B7": {
   "support-texture": "SNES/support-texture/F1DCE2B7.png",
   "wheel": "SNES/wheel/F1DCE2B7.png"
+ },
+ "F1DDAAEB": {
+  "wheel": "SNES/wheel/F1DDAAEB.png"
  },
  "F1E2BF1D": {
   "support-texture": "NDS/support-texture/F1E2BF1D.png",
@@ -128819,6 +129920,9 @@
  "F2626582": {
   "support-texture": "NDS/support-texture/F2626582.png",
   "wheel": "NDS/wheel/F2626582.png"
+ },
+ "F268DC1B": {
+  "wheel": "SNES/wheel/F268DC1B.png"
  },
  "F269A297": {
   "support-texture": "NDS/support-texture/F269A297.png",
@@ -129232,6 +130336,9 @@
   "support-texture": "NES/support-texture/F33FD140.png",
   "wheel": "NES/wheel/F33FD140.png"
  },
+ "F340C344": {
+  "wheel": "SNES/wheel/F340C344.png"
+ },
  "F344D661": {
   "support-texture": "GBA/support-texture/F344D661.png",
   "wheel": "GBA/wheel/F344D661.png",
@@ -129340,6 +130447,9 @@
  "F3815D6B": {
   "support-texture": "NDS/support-texture/F3815D6B.png",
   "wheel": "NDS/wheel/F3815D6B.png"
+ },
+ "F384B235": {
+  "wheel": "SNES/wheel/F384B235.png"
  },
  "F3850BCE": {
   "support-texture": "NES/support-texture/F3850BCE.png",
@@ -130087,6 +131197,9 @@
   "support-texture": "SNES/support-texture/F4DEFCAE.png",
   "wheel": "SNES/wheel/F4DEFCAE.png"
  },
+ "F4DF0912": {
+  "wheel": "SNES/wheel/F4DF0912.png"
+ },
  "F4E2215B": {
   "wheel": "NDS/wheel/F4E2215B.png"
  },
@@ -130202,6 +131315,10 @@
    "sure": true
   }
  },
+ "F50FB0B7": {
+  "support-texture": "SNES/support-texture/F50FB0B7.png",
+  "wheel": "SNES/wheel/F50FB0B7.png"
+ },
  "F5109BC8": {
   "support-texture": "NDS/support-texture/F5109BC8.png",
   "wheel": "NDS/wheel/F5109BC8.png"
@@ -130261,6 +131378,9 @@
    "ground": "b5b2ac",
    "sure": false
   }
+ },
+ "F5357704": {
+  "wheel": "SNES/wheel/F5357704.png"
  },
  "F53B8DBE": {
   "support-texture": "NDS/support-texture/F53B8DBE.png",
@@ -130558,6 +131678,10 @@
   "support-texture": "SNES/support-texture/F5BFE41E.png",
   "wheel": "SNES/wheel/F5BFE41E.png"
  },
+ "F5C19C84": {
+  "support-texture": "SNES/support-texture/F5C19C84.png",
+  "wheel": "SNES/wheel/F5C19C84.png"
+ },
  "F5C85BEB": {
   "support-texture": "GBA/support-texture/F5C85BEB.png",
   "wheel": "GBA/wheel/F5C85BEB.png",
@@ -130661,6 +131785,9 @@
    "ground": "b9a99a",
    "sure": false
   }
+ },
+ "F5E78CAC": {
+  "wheel": "SNES/wheel/F5E78CAC.png"
  },
  "F5ED5F14": {
   "support-texture": "GBA/support-texture/F5ED5F14.png",
@@ -131681,6 +132808,10 @@
  "F79D3F57": {
   "support-texture": "NES/support-texture/F79D3F57.png"
  },
+ "F79F706F": {
+  "support-texture": "SNES/support-texture/F79F706F.png",
+  "wheel": "SNES/wheel/F79F706F.png"
+ },
  "F79FFEDF": {
   "support-texture": "GBA/support-texture/F79FFEDF.png",
   "wheel": "GBA/wheel/F79FFEDF.png",
@@ -131852,6 +132983,9 @@
  "F7FC9505": {
   "support-texture": "NES/support-texture/F7FC9505.png",
   "wheel": "NES/wheel/F7FC9505.png"
+ },
+ "F800177A": {
+  "wheel": "SNES/wheel/F800177A.png"
  },
  "F8013B49": {
   "support-texture": "NES/support-texture/F8013B49.png",
@@ -132217,6 +133351,10 @@
    "sure": true
   }
  },
+ "F8C2024A": {
+  "support-texture": "SNES/support-texture/F8C2024A.png",
+  "wheel": "SNES/wheel/F8C2024A.png"
+ },
  "F8C5021B": {
   "support-texture": "GBC/support-texture/F8C5021B.png",
   "wheel": "GBC/wheel/F8C5021B.png",
@@ -132451,6 +133589,9 @@
  "F92C84F1": {
   "support-texture": "NDS/support-texture/F92C84F1.png",
   "wheel": "NDS/wheel/F92C84F1.png"
+ },
+ "F9350CAA": {
+  "wheel": "SNES/wheel/F9350CAA.png"
  },
  "F93638DE": {
   "wheel": "NDS/wheel/F93638DE.png"
@@ -132995,6 +134136,10 @@
   "support-texture": "NES/support-texture/FA5C10F5.png",
   "wheel": "NES/wheel/FA5C10F5.png"
  },
+ "FA5D294E": {
+  "support-texture": "SNES/support-texture/FA5D294E.png",
+  "wheel": "SNES/wheel/FA5D294E.png"
+ },
  "FA5F6639": {
   "support-texture": "NES/support-texture/FA5F6639.png",
   "wheel": "NES/wheel/FA5F6639.png"
@@ -133049,6 +134194,9 @@
  "FA7AA56F": {
   "support-texture": "NES/support-texture/FA7AA56F.png",
   "wheel": "NES/wheel/FA7AA56F.png"
+ },
+ "FA7B4692": {
+  "wheel": "SNES/wheel/FA7B4692.png"
  },
  "FA7E5D66": {
   "support-texture": "TG16/support-texture/FA7E5D66.png",
@@ -133365,6 +134513,9 @@
  "FB17A0CF": {
   "support-texture": "NDS/support-texture/FB17A0CF.png",
   "wheel": "NDS/wheel/FB17A0CF.png"
+ },
+ "FB1A2E4D": {
+  "wheel": "SNES/wheel/FB1A2E4D.png"
  },
  "FB1C9082": {
   "support-texture": "SNES/support-texture/FB1C9082.png",
@@ -133685,6 +134836,9 @@
   "support-texture": "NDS/support-texture/FBA70AC5.png",
   "wheel": "NDS/wheel/FBA70AC5.png"
  },
+ "FBA7789E": {
+  "wheel": "SNES/wheel/FBA7789E.png"
+ },
  "FBA94148": {
   "support-texture": "SMS/support-texture/FBA94148.png",
   "wheel": "SMS/wheel/FBA94148.png"
@@ -133769,6 +134923,9 @@
  "FBCA535D": {
   "support-texture": "NES/support-texture/FBCA535D.png",
   "wheel": "NES/wheel/FBCA535D.png"
+ },
+ "FBD44350": {
+  "wheel": "SNES/wheel/FBD44350.png"
  },
  "FBD70FA2": {
   "support-texture": "NES/support-texture/FBD70FA2.png",
@@ -134075,6 +135232,9 @@
    "sure": false
   }
  },
+ "FC579C12": {
+  "wheel": "SNES/wheel/FC579C12.png"
+ },
  "FC57DC84": {
   "support-texture": "NES/support-texture/FC57DC84.png",
   "wheel": "NES/wheel/FC57DC84.png"
@@ -134242,6 +135402,10 @@
  "FCA5FB4F": {
   "support-texture": "NDS/support-texture/FCA5FB4F.png",
   "wheel": "NDS/wheel/FCA5FB4F.png"
+ },
+ "FCAAFE47": {
+  "support-texture": "SNES/support-texture/FCAAFE47.png",
+  "wheel": "SNES/wheel/FCAAFE47.png"
  },
  "FCACBCF3": {
   "support-texture": "NDS/support-texture/FCACBCF3.png",
@@ -134742,6 +135906,9 @@
    "ground": "17110a",
    "sure": true
   }
+ },
+ "FDA5DACC": {
+  "wheel": "SNES/wheel/FDA5DACC.png"
  },
  "FDA7ACE3": {
   "support-texture": "SNES/support-texture/FDA7ACE3.png",
@@ -135513,6 +136680,13 @@
    "sure": false
   }
  },
+ "FF355121": {
+  "support-texture": "SNES/support-texture/FF355121.png",
+  "wheel": "SNES/wheel/FF355121.png"
+ },
+ "FF3582C7": {
+  "wheel": "SNES/wheel/FF3582C7.png"
+ },
  "FF3A1DFE": {
   "support-texture": "SNES/support-texture/FF3A1DFE.png",
   "wheel": "SNES/wheel/FF3A1DFE.png"
@@ -135851,6 +137025,10 @@
    "sure": false
   }
  },
+ "FFDC19BC": {
+  "support-texture": "SNES/support-texture/FFDC19BC.png",
+  "wheel": "SNES/wheel/FFDC19BC.png"
+ },
  "FFE264D5": {
   "support-texture": "NDS/support-texture/FFE264D5.png",
   "wheel": "NDS/wheel/FFE264D5.png"
@@ -135886,6 +137064,9 @@
    "ground": "ced3bc",
    "sure": false
   }
+ },
+ "FFEBC02A": {
+  "wheel": "SNES/wheel/FFEBC02A.png"
  },
  "FFF07438": {
   "support-texture": "NDS/support-texture/FFF07438.png",
