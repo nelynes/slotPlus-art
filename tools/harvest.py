@@ -63,6 +63,9 @@ SYSTEMS = [
     # For the GKD 350H Ultra build, whose near-square screen suits the SNES. Also ahead of the DS.
     # No-Intro's SNES dumps carry no copier header, so a game is filed under its headerless CRC.
     ('SNES', 'Nintendo - Super Nintendo Entertainment System', ['snes', 'superfamicom', 'supernintendo']),
+    # The Satellaview's memory packs (.bs) share the SNES folder, as slotPlus shelves them with
+    # the SNES. Added without a look at ScreenScraper's list (2026-12-13), so optional.
+    ('SNES', 'Nintendo - Satellaview', ['satellaview', 'bsx', 'bssatellaview']),
     ('SMS', 'Sega - Master System - Mark III', ['mastersystem', 'segamastersystem', 'sms']),
     ('NDS', 'Nintendo - Nintendo DS', ['nds', 'nintendods']),
     # slot's own art set already covers these three; they are here for a run that asks for them.
@@ -72,8 +75,8 @@ SYSTEMS = [
 ]
 # A system ScreenScraper's list may not name as expected is passed over with a warning, where
 # any other stops the run: the Disk System was added without a look at the list (2026-12-12),
-# and must not hold up the systems queued behind it.
-OPTIONAL = {'Nintendo - Family Computer Disk System'}
+# and must not hold up the systems queued behind it. So was the Satellaview (2026-12-13).
+OPTIONAL = {'Nintendo - Family Computer Disk System', 'Nintendo - Satellaview'}
 DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'SMS', 'NDS')
 
 MEDIA = ('support-texture', 'wheel')

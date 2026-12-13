@@ -48,6 +48,7 @@ class ResolveIds(unittest.TestCase):
             'Nintendo - Nintendo Entertainment System': 3, 'Sega - Master System - Mark III': 2,
             'Nintendo - Family Computer Disk System': 107,
             'Nintendo - Super Nintendo Entertainment System': 4,
+            'Nintendo - Satellaview': 105,
         })
 
     def test_a_system_with_no_matching_name_stops_the_run(self):
