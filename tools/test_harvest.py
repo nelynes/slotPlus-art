@@ -35,6 +35,7 @@ LISTED = [
     {'id': '2', 'noms': {'nom_eu': 'Master System', 'nom_jp': 'Mark III', 'nom_retropie': 'mastersystem'}},
     {'id': '4', 'noms': {'nom_eu': 'Super Nintendo', 'nom_jp': 'Super Famicom', 'nom_retropie': 'snes'}},
     {'id': '105', 'noms': {'nom_eu': 'Satellaview', 'nom_retropie': 'satellaview'}},
+    {'id': '14', 'noms': {'nom_eu': 'Nintendo 64', 'nom_retropie': 'n64'}},
 ]
 
 
@@ -49,6 +50,7 @@ class ResolveIds(unittest.TestCase):
             'Nintendo - Family Computer Disk System': 107,
             'Nintendo - Super Nintendo Entertainment System': 4,
             'Nintendo - Satellaview': 105,
+            'Nintendo - Nintendo 64': 14,
         })
 
     def test_a_system_with_no_matching_name_stops_the_run(self):
@@ -93,6 +95,19 @@ game (
         self.assertEqual(harvest.parse_dat(text),
                          {'393A432F': ('Super Mario Bros. (World)', 'Super Mario Bros. (World).nes', 40976)})
 
+
+    def test_an_n64_cart_is_kept_in_z64_order_and_not_byte_swapped(self):
+        text = '''game (
+	name "Super Mario 64 (USA)"
+	rom ( name "Super Mario 64 (USA).z64" size 8388608 crc 3CE60709 )
+)
+game (
+	name "Super Mario 64 (USA)"
+	rom ( name "Super Mario 64 (USA).v64" size 8388608 crc 42C43204 )
+)
+'''
+        self.assertEqual(harvest.parse_dat(text),
+                         {'3CE60709': ('Super Mario 64 (USA)', 'Super Mario 64 (USA).z64', 8388608)})
 
     def test_a_disk_is_kept_as_its_fds_and_not_its_quick_disk_image(self):
         text = '''game (

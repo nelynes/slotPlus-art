@@ -66,6 +66,8 @@ SYSTEMS = [
     # The Satellaview's memory packs (.bs) share the SNES folder, as slotPlus shelves them with
     # the SNES. Added without a look at ScreenScraper's list (2026-12-13), so optional.
     ('SNES', 'Nintendo - Satellaview', ['satellaview', 'bsx', 'bssatellaview']),
+    # For the GKD 350H Ultra build, which plays N64 games on arqN64. Ahead of the DS too.
+    ('N64', 'Nintendo - Nintendo 64', ['n64', 'nintendo64']),
     ('SMS', 'Sega - Master System - Mark III', ['mastersystem', 'segamastersystem', 'sms']),
     ('NDS', 'Nintendo - Nintendo DS', ['nds', 'nintendods']),
     # slot's own art set already covers these three; they are here for a run that asks for them.
@@ -77,7 +79,7 @@ SYSTEMS = [
 # any other stops the run: the Disk System was added without a look at the list (2026-12-12),
 # and must not hold up the systems queued behind it. So was the Satellaview (2026-12-13).
 OPTIONAL = {'Nintendo - Family Computer Disk System', 'Nintendo - Satellaview'}
-DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'SMS', 'NDS')
+DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'N64', 'SMS', 'NDS')
 
 MEDIA = ('support-texture', 'wheel')
 # A label is shown a couple of hundred pixels wide; this keeps detail for a 2x export without
@@ -222,13 +224,15 @@ def parse_dat(text):
     The NES database lists each game twice, with its 16-byte iNES header (.nes) and without it
     (.unh). Only the headered dump is kept, as roms are kept on a card, so a game is asked about
     once rather than twice. The Disk System's lists each disk as a .fds and as a .qd (a Quick
-    Disk image, a little longer); only the .fds is kept."""
+    Disk image, a little longer); only the .fds is kept. The N64's lists each cart in the
+    console's own byte order (.z64) and byte-swapped (.v64); slotPlus hashes every dump in
+    .z64 order, whatever its own, so only the .z64 is kept."""
     out = {}
     for block in re.finditer(r'game\s*\((.*?)\n\)', text, re.S):
         body = block.group(1)
         name = re.search(r'name\s+"([^"]+)"', body)
         rom = re.search(r'rom\s*\(\s*name\s+"([^"]+)"\s+size\s+(\d+)\s+crc\s+([0-9A-Fa-f]{8})', body)
-        if rom and rom.group(1).lower().endswith(('.unh', '.qd')):
+        if rom and rom.group(1).lower().endswith(('.unh', '.qd', '.v64')):
             continue
         if name and rom:
             out[rom.group(3).upper()] = (name.group(1), rom.group(1), int(rom.group(2)))
