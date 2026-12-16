@@ -46,6 +46,8 @@ DATABASES = {
     'SNES': ['Nintendo - Super Nintendo Entertainment System'],
     'N64': ['Nintendo - Nintendo 64'],
     'SMS': ['Sega - Master System - Mark III'],
+    'Genesis': ['Sega - Mega Drive - Genesis'],
+    '32X': ['Sega - 32X'],
 }
 
 

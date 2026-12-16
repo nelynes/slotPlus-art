@@ -69,6 +69,10 @@ SYSTEMS = [
     # For the GKD 350H Ultra build, which plays N64 games on arqN64. Ahead of the DS too.
     ('N64', 'Nintendo - Nintendo 64', ['n64', 'nintendo64']),
     ('SMS', 'Sega - Master System - Mark III', ['mastersystem', 'segamastersystem', 'sms']),
+    # For the GKD build's Genesis shelf. 32X carts sit on that shelf but keep a card folder of
+    # their own, so they are filed apart. Both ahead of the DS.
+    ('Genesis', 'Sega - Mega Drive - Genesis', ['megadrive', 'genesis', 'segagenesis']),
+    ('32X', 'Sega - 32X', ['sega32x', 'megadrive32x', 'genesis32x', '32x']),
     ('NDS', 'Nintendo - Nintendo DS', ['nds', 'nintendods']),
     # slot's own art set already covers these three; they are here for a run that asks for them.
     ('GBA', 'Nintendo - Game Boy Advance', ['gameboyadvance', 'gba']),
@@ -77,9 +81,14 @@ SYSTEMS = [
 ]
 # A system ScreenScraper's list may not name as expected is passed over with a warning, where
 # any other stops the run: the Disk System was added without a look at the list (2026-12-12),
-# and must not hold up the systems queued behind it. So was the Satellaview (2026-12-13).
-OPTIONAL = {'Nintendo - Family Computer Disk System', 'Nintendo - Satellaview'}
-DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'N64', 'SMS', 'NDS')
+# and must not hold up the systems queued behind it. So was the Satellaview (2026-12-13), and
+# so were the Genesis and the 32X (2026-12-15).
+OPTIONAL = {
+    'Nintendo - Family Computer Disk System', 'Nintendo - Satellaview',
+    'Sega - Mega Drive - Genesis', 'Sega - 32X',
+}
+DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'N64', 'SMS', 'Genesis', '32X',
+                   'NDS')
 
 MEDIA = ('support-texture', 'wheel')
 # A label is shown a couple of hundred pixels wide; this keeps detail for a 2x export without
