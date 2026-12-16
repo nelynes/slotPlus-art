@@ -36,6 +36,9 @@ LISTED = [
     {'id': '4', 'noms': {'nom_eu': 'Super Nintendo', 'nom_jp': 'Super Famicom', 'nom_retropie': 'snes'}},
     {'id': '105', 'noms': {'nom_eu': 'Satellaview', 'nom_retropie': 'satellaview'}},
     {'id': '14', 'noms': {'nom_eu': 'Nintendo 64', 'nom_retropie': 'n64'}},
+    {'id': '1', 'noms': {'nom_eu': 'Megadrive', 'nom_us': 'Genesis', 'nom_retropie': 'megadrive'}},
+    {'id': '19', 'noms': {'nom_eu': 'Megadrive 32X', 'nom_us': 'Genesis 32X', 'nom_retropie': 'sega32x'}},
+    {'id': '20', 'noms': {'nom_eu': 'Mega-CD', 'nom_us': 'Sega CD', 'nom_retropie': 'segacd'}},
 ]
 
 
@@ -51,7 +54,13 @@ class ResolveIds(unittest.TestCase):
             'Nintendo - Super Nintendo Entertainment System': 4,
             'Nintendo - Satellaview': 105,
             'Nintendo - Nintendo 64': 14,
+            'Sega - Mega Drive - Genesis': 1, 'Sega - 32X': 19,
         })
+
+    def test_the_genesis_and_32x_are_passed_over_when_the_list_does_not_name_them(self):
+        sega = [s for s in harvest.SYSTEMS if s[0] in ('SMS', 'Genesis', '32X')]
+        listed = [s for s in LISTED if s['id'] not in ('1', '19')]
+        self.assertEqual(harvest.resolve_ids(listed, sega), {'Sega - Master System - Mark III': 2})
 
     def test_a_system_with_no_matching_name_stops_the_run(self):
         with self.assertRaises(SystemExit):
@@ -69,6 +78,16 @@ class ResolveIds(unittest.TestCase):
 
 
 class ParseDat(unittest.TestCase):
+    def test_a_genesis_cart_is_kept_under_its_md_dump(self):
+        text = '''game (
+	name "Sonic The Hedgehog (USA, Europe)"
+	rom ( name "Sonic The Hedgehog (USA, Europe).md" size 524288 crc F9394E97 )
+)
+'''
+        self.assertEqual(harvest.parse_dat(text),
+                         {'F9394E97': ('Sonic The Hedgehog (USA, Europe)',
+                                       'Sonic The Hedgehog (USA, Europe).md', 524288)})
+
     def test_a_dat_gives_each_dump_its_name_file_and_size(self):
         text = '''clrmamepro (
 \tname "Atari - Lynx"
