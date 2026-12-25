@@ -38,6 +38,7 @@ DATABASES = {
     'GBC': ['Nintendo - Game Boy Color'],
     'WS': ['Bandai - WonderSwan', 'Bandai - WonderSwan Color'],
     'Lynx': ['Atari - Lynx'],
+    'PokeMini': ['Nintendo - Pokemon Mini'],
     'GG': ['Sega - Game Gear'],
     'NGP': ['SNK - Neo Geo Pocket', 'SNK - Neo Geo Pocket Color'],
     'TG16': ['NEC - PC Engine - TurboGrafx 16'],

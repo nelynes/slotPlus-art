@@ -38,7 +38,7 @@ jobs:
           # not published: with NES the site
           # grew from 7.4 to 9.0 GB, and Pages no longer finished deploying it inside
           # deploy-pages's ten minutes (2026-12-10). Pages' stated limit for a site is 1 GB.
-          for d in GBA GB GBC WS Lynx GG NGP TG16 NDS; do
+          for d in GBA GB GBC WS Lynx PokeMini GG NGP TG16 NDS; do
             if [ -d "$d" ]; then cp -R "$d" _site/; fi
           done
           python3 -c "import json; json.load(open('_site/index.json'))"

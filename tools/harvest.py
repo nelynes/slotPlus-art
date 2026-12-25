@@ -48,6 +48,8 @@ SYSTEMS = [
     ('WS', 'Bandai - WonderSwan', ['wonderswan']),
     ('WS', 'Bandai - WonderSwan Color', ['wonderswancolor']),
     ('Lynx', 'Atari - Lynx', ['lynx', 'atarilynx']),
+    # Its accented name loses the e when it is made plain, so that spelling is listed too.
+    ('PokeMini', 'Nintendo - Pokemon Mini', ['pokemonmini', 'pokemini', 'pokmonmini']),
     ('GG', 'Sega - Game Gear', ['gamegear']),
     ('NGP', 'SNK - Neo Geo Pocket', ['neogeopocket', 'ngp']),
     ('NGP', 'SNK - Neo Geo Pocket Color', ['neogeopocketcolor', 'ngpc']),
@@ -82,13 +84,13 @@ SYSTEMS = [
 # A system ScreenScraper's list may not name as expected is passed over with a warning, where
 # any other stops the run: the Disk System was added without a look at the list (2026-12-12),
 # and must not hold up the systems queued behind it. So was the Satellaview (2026-12-13), and
-# so were the Genesis and the 32X (2026-12-15).
+# so were the Genesis and the 32X (2026-12-15) and the Pokemon mini (2026-12-25).
 OPTIONAL = {
     'Nintendo - Family Computer Disk System', 'Nintendo - Satellaview',
-    'Sega - Mega Drive - Genesis', 'Sega - 32X',
+    'Sega - Mega Drive - Genesis', 'Sega - 32X', 'Nintendo - Pokemon Mini',
 }
-DEFAULT_FOLDERS = ('WS', 'Lynx', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'N64', 'SMS', 'Genesis', '32X',
-                   'NDS')
+DEFAULT_FOLDERS = ('WS', 'Lynx', 'PokeMini', 'GG', 'NGP', 'TG16', 'NES', 'SNES', 'N64', 'SMS', 'Genesis',
+                   '32X', 'NDS')
 
 MEDIA = ('support-texture', 'wheel')
 # A label is shown a couple of hundred pixels wide; this keeps detail for a 2x export without

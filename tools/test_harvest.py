@@ -23,6 +23,7 @@ LISTED = [
     {'id': '45', 'noms': {'nom_eu': 'WonderSwan', 'nom_recalbox': 'wswan', 'noms_commun': 'WonderSwan,WS'}},
     {'id': '46', 'noms': {'nom_eu': 'WonderSwan Color', 'nom_retropie': 'wonderswancolor'}},
     {'id': '28', 'noms': {'nom_eu': 'Lynx', 'nom_retropie': 'atarilynx'}},
+    {'id': '211', 'noms': {'nom_eu': 'Pokémon mini'}},
     {'id': '21', 'noms': {'nom_eu': 'Game Gear', 'nom_retropie': 'gamegear'}},
     {'id': '25', 'noms': {'nom_eu': 'Neo-Geo Pocket', 'nom_retropie': 'ngp'}},
     {'id': '82', 'noms': {'nom_eu': 'Neo-Geo Pocket Color', 'nom_retropie': 'ngpc'}},
@@ -47,6 +48,7 @@ class ResolveIds(unittest.TestCase):
         ids = harvest.resolve_ids(LISTED, [s for s in harvest.SYSTEMS if s[0] in harvest.DEFAULT_FOLDERS])
         self.assertEqual(ids, {
             'Bandai - WonderSwan': 45, 'Bandai - WonderSwan Color': 46, 'Atari - Lynx': 28,
+            'Nintendo - Pokemon Mini': 211,
             'Sega - Game Gear': 21, 'SNK - Neo Geo Pocket': 25, 'SNK - Neo Geo Pocket Color': 82,
             'NEC - PC Engine - TurboGrafx 16': 31, 'Nintendo - Nintendo DS': 15,
             'Nintendo - Nintendo Entertainment System': 3, 'Sega - Master System - Mark III': 2,
