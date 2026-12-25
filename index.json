@@ -486,6 +486,10 @@
    "sure": true
   }
  },
+ "00D8C968": {
+  "support-texture": "PokeMini/support-texture/00D8C968.png",
+  "wheel": "PokeMini/wheel/00D8C968.png"
+ },
  "00DA3704": {
   "support-texture": "N64/support-texture/00DA3704.png",
   "wheel": "N64/wheel/00DA3704.png"
@@ -907,6 +911,10 @@
  "0184EC77": {
   "support-texture": "NES/support-texture/0184EC77.png",
   "wheel": "NES/wheel/0184EC77.png"
+ },
+ "0186EA70": {
+  "support-texture": "PokeMini/support-texture/0186EA70.png",
+  "wheel": "PokeMini/wheel/0186EA70.png"
  },
  "0187988F": {
   "support-texture": "GBA/support-texture/0187988F.png",
@@ -7514,6 +7522,10 @@
   "support-texture": "SNES/support-texture/0CF53835.png",
   "wheel": "SNES/wheel/0CF53835.png"
  },
+ "0CFB4D1C": {
+  "support-texture": "PokeMini/support-texture/0CFB4D1C.png",
+  "wheel": "PokeMini/wheel/0CFB4D1C.png"
+ },
  "0CFBD54B": {
   "support-texture": "NDS/support-texture/0CFBD54B.png",
   "wheel": "NDS/wheel/0CFBD54B.png"
@@ -8112,6 +8124,10 @@
  "0E1D3327": {
   "support-texture": "NES/support-texture/0E1D3327.png"
  },
+ "0E1E150B": {
+  "support-texture": "PokeMini/support-texture/0E1E150B.png",
+  "wheel": "PokeMini/wheel/0E1E150B.png"
+ },
  "0E1E6F0B": {
   "support-texture": "NDS/support-texture/0E1E6F0B.png",
   "wheel": "NDS/wheel/0E1E6F0B.png"
@@ -8323,6 +8339,10 @@
  "0E702444": {
   "support-texture": "Lynx/support-texture/0E702444.png",
   "wheel": "Lynx/wheel/0E702444.png"
+ },
+ "0E7752E8": {
+  "support-texture": "PokeMini/support-texture/0E7752E8.png",
+  "wheel": "PokeMini/wheel/0E7752E8.png"
  },
  "0E777C7F": {
   "wheel": "NES/wheel/0E777C7F.png"
@@ -14664,6 +14684,10 @@
   "support-texture": "SNES/support-texture/199D37DC.png",
   "wheel": "SNES/wheel/199D37DC.png"
  },
+ "199D7AB1": {
+  "support-texture": "PokeMini/support-texture/199D7AB1.png",
+  "wheel": "PokeMini/wheel/199D7AB1.png"
+ },
  "199F7F56": {
   "support-texture": "NES/support-texture/199F7F56.png",
   "wheel": "NES/wheel/199F7F56.png"
@@ -19749,6 +19773,10 @@
   "support-texture": "TG16/support-texture/220EBF91.png",
   "wheel": "TG16/wheel/220EBF91.png"
  },
+ "22101046": {
+  "support-texture": "PokeMini/support-texture/22101046.png",
+  "wheel": "PokeMini/wheel/22101046.png"
+ },
  "221541E2": {
   "support-texture": "NES/support-texture/221541E2.png",
   "wheel": "NES/wheel/221541E2.png"
@@ -24202,6 +24230,10 @@
    "sure": false
   }
  },
+ "296DA9BB": {
+  "support-texture": "PokeMini/support-texture/296DA9BB.png",
+  "wheel": "PokeMini/wheel/296DA9BB.png"
+ },
  "296E1092": {
   "support-texture": "GBA/support-texture/296E1092.png",
   "wheel": "GBA/wheel/296E1092.png",
@@ -25122,6 +25154,10 @@
  "2B31AA0A": {
   "support-texture": "NES/support-texture/2B31AA0A.png",
   "wheel": "NES/wheel/2B31AA0A.png"
+ },
+ "2B348340": {
+  "support-texture": "PokeMini/support-texture/2B348340.png",
+  "wheel": "PokeMini/wheel/2B348340.png"
  },
  "2B34A672": {
   "support-texture": "NDS/support-texture/2B34A672.png",
@@ -27792,6 +27828,10 @@
  "2FA83B4A": {
   "support-texture": "NDS/support-texture/2FA83B4A.png"
  },
+ "2FB23527": {
+  "support-texture": "PokeMini/support-texture/2FB23527.png",
+  "wheel": "PokeMini/wheel/2FB23527.png"
+ },
  "2FB398F9": {
   "support-texture": "GBC/support-texture/2FB398F9.png",
   "wheel": "GBC/wheel/2FB398F9.png",
@@ -28003,6 +28043,10 @@
  "30034EA6": {
   "support-texture": "NES/support-texture/30034EA6.png",
   "wheel": "NES/wheel/30034EA6.png"
+ },
+ "3004C354": {
+  "support-texture": "PokeMini/support-texture/3004C354.png",
+  "wheel": "PokeMini/wheel/3004C354.png"
  },
  "30082C78": {
   "support-texture": "NDS/support-texture/30082C78.png",
@@ -29983,6 +30027,10 @@
    "sure": false
   }
  },
+ "3322ED38": {
+  "support-texture": "PokeMini/support-texture/3322ED38.png",
+  "wheel": "PokeMini/wheel/3322ED38.png"
+ },
  "3322EFFC": {
   "support-texture": "SNES/support-texture/3322EFFC.png",
   "wheel": "SNES/wheel/3322EFFC.png"
@@ -30326,6 +30374,10 @@
  "33B1979F": {
   "support-texture": "Genesis/support-texture/33B1979F.png",
   "wheel": "Genesis/wheel/33B1979F.png"
+ },
+ "33B3492B": {
+  "support-texture": "PokeMini/support-texture/33B3492B.png",
+  "wheel": "PokeMini/wheel/33B3492B.png"
  },
  "33B5B551": {
   "support-texture": "NES/support-texture/33B5B551.png",
@@ -33504,6 +33556,10 @@
  "398D2214": {
   "support-texture": "NES/support-texture/398D2214.png",
   "wheel": "NES/wheel/398D2214.png"
+ },
+ "398D47DE": {
+  "support-texture": "PokeMini/support-texture/398D47DE.png",
+  "wheel": "PokeMini/wheel/398D47DE.png"
  },
  "398F2358": {
   "support-texture": "GG/support-texture/398F2358.png",
@@ -40058,6 +40114,10 @@
    "ground": "caa90e",
    "sure": false
   }
+ },
+ "44C5271E": {
+  "support-texture": "PokeMini/support-texture/44C5271E.png",
+  "wheel": "PokeMini/wheel/44C5271E.png"
  },
  "44C7B431": {
   "support-texture": "NES/support-texture/44C7B431.png",
@@ -49571,6 +49631,10 @@
  "54AB42A4": {
   "support-texture": "GG/support-texture/54AB42A4.png",
   "wheel": "GG/wheel/54AB42A4.png"
+ },
+ "54ACB670": {
+  "support-texture": "PokeMini/support-texture/54ACB670.png",
+  "wheel": "PokeMini/wheel/54ACB670.png"
  },
  "54ADB621": {
   "support-texture": "NES/support-texture/54ADB621.png",
@@ -61711,6 +61775,9 @@
   "support-texture": "NDS/support-texture/68DD049B.png",
   "wheel": "NDS/wheel/68DD049B.png"
  },
+ "68E0DA6F": {
+  "support-texture": "PokeMini/support-texture/68E0DA6F.png"
+ },
  "68E3B021": {
   "support-texture": "NDS/support-texture/68E3B021.png",
   "wheel": "NDS/wheel/68E3B021.png"
@@ -65689,6 +65756,10 @@
    "sure": false
   }
  },
+ "6F8AE656": {
+  "support-texture": "PokeMini/support-texture/6F8AE656.png",
+  "wheel": "PokeMini/wheel/6F8AE656.png"
+ },
  "6F8BFDBC": {
   "support-texture": "GBA/support-texture/6F8BFDBC.png",
   "wheel": "GBA/wheel/6F8BFDBC.png",
@@ -69652,6 +69723,10 @@
    "sure": false
   }
  },
+ "76A1BBF8": {
+  "support-texture": "PokeMini/support-texture/76A1BBF8.png",
+  "wheel": "PokeMini/wheel/76A1BBF8.png"
+ },
  "76A93ED8": {
   "support-texture": "NES/support-texture/76A93ED8.png",
   "wheel": "NES/wheel/76A93ED8.png"
@@ -70050,6 +70125,10 @@
  "7770AF90": {
   "support-texture": "NDS/support-texture/7770AF90.png",
   "wheel": "NDS/wheel/7770AF90.png"
+ },
+ "7776F2BB": {
+  "support-texture": "PokeMini/support-texture/7776F2BB.png",
+  "wheel": "PokeMini/wheel/7776F2BB.png"
  },
  "7776F9AE": {
   "support-texture": "NDS/support-texture/7776F9AE.png",
@@ -77024,6 +77103,10 @@
   "support-texture": "SNES/support-texture/830BC11C.png",
   "wheel": "SNES/wheel/830BC11C.png"
  },
+ "830DA957": {
+  "support-texture": "PokeMini/support-texture/830DA957.png",
+  "wheel": "PokeMini/wheel/830DA957.png"
+ },
  "830FC2A0": {
   "support-texture": "NES/support-texture/830FC2A0.png",
   "wheel": "NES/wheel/830FC2A0.png"
@@ -81192,6 +81275,10 @@
   "support-texture": "SNES/support-texture/8A2D377E.png",
   "wheel": "SNES/wheel/8A2D377E.png"
  },
+ "8A2FC063": {
+  "support-texture": "PokeMini/support-texture/8A2FC063.png",
+  "wheel": "PokeMini/wheel/8A2FC063.png"
+ },
  "8A312A42": {
   "wheel": "NDS/wheel/8A312A42.png"
  },
@@ -82597,6 +82684,10 @@
    "ground": "2977d7",
    "sure": false
   }
+ },
+ "8C557C89": {
+  "support-texture": "PokeMini/support-texture/8C557C89.png",
+  "wheel": "PokeMini/wheel/8C557C89.png"
  },
  "8C565CB6": {
   "support-texture": "TG16/support-texture/8C565CB6.png",
@@ -84508,6 +84599,10 @@
  "8F6A0857": {
   "support-texture": "NDS/support-texture/8F6A0857.png",
   "wheel": "NDS/wheel/8F6A0857.png"
+ },
+ "8F731830": {
+  "support-texture": "PokeMini/support-texture/8F731830.png",
+  "wheel": "PokeMini/wheel/8F731830.png"
  },
  "8F77022A": {
   "support-texture": "NDS/support-texture/8F77022A.png",
@@ -86967,6 +87062,10 @@
   "support-texture": "NES/support-texture/9389C2FB.png",
   "wheel": "NES/wheel/9389C2FB.png"
  },
+ "938D3819": {
+  "support-texture": "PokeMini/support-texture/938D3819.png",
+  "wheel": "PokeMini/wheel/938D3819.png"
+ },
  "93935BEE": {
   "support-texture": "SNES/support-texture/93935BEE.png",
   "wheel": "SNES/wheel/93935BEE.png"
@@ -88222,6 +88321,10 @@
    "ground": "638725",
    "sure": false
   }
+ },
+ "95AFAE59": {
+  "support-texture": "PokeMini/support-texture/95AFAE59.png",
+  "wheel": "PokeMini/wheel/95AFAE59.png"
  },
  "95B0EA2B": {
   "support-texture": "Genesis/support-texture/95B0EA2B.png",
@@ -93992,6 +94095,10 @@
   "support-texture": "SNES/support-texture/9FD460A4.png",
   "wheel": "SNES/wheel/9FD460A4.png"
  },
+ "9FD4D48B": {
+  "support-texture": "PokeMini/support-texture/9FD4D48B.png",
+  "wheel": "PokeMini/wheel/9FD4D48B.png"
+ },
  "9FD5A202": {
   "support-texture": "GBC/support-texture/9FD5A202.png",
   "wheel": "GBC/wheel/9FD5A202.png",
@@ -94110,6 +94217,10 @@
  "A0069E9B": {
   "support-texture": "NES/support-texture/A0069E9B.png",
   "wheel": "NES/wheel/A0069E9B.png"
+ },
+ "A0091534": {
+  "support-texture": "PokeMini/support-texture/A0091534.png",
+  "wheel": "PokeMini/wheel/A0091534.png"
  },
  "A0093822": {
   "support-texture": "GBA/support-texture/A0093822.png",
@@ -95384,6 +95495,10 @@
  "A22CE554": {
   "support-texture": "NDS/support-texture/A22CE554.png",
   "wheel": "NDS/wheel/A22CE554.png"
+ },
+ "A22D00A7": {
+  "support-texture": "PokeMini/support-texture/A22D00A7.png",
+  "wheel": "PokeMini/wheel/A22D00A7.png"
  },
  "A22EBBF3": {
   "support-texture": "NES/support-texture/A22EBBF3.png",
@@ -102236,6 +102351,10 @@
   "support-texture": "NDS/support-texture/AE2DB9A9.png",
   "wheel": "NDS/wheel/AE2DB9A9.png"
  },
+ "AE2DDE60": {
+  "support-texture": "PokeMini/support-texture/AE2DDE60.png",
+  "wheel": "PokeMini/wheel/AE2DDE60.png"
+ },
  "AE2F798A": {
   "support-texture": "NES/support-texture/AE2F798A.png",
   "wheel": "NES/wheel/AE2F798A.png"
@@ -106071,6 +106190,10 @@
   "support-texture": "NDS/support-texture/B4B41BD8.png",
   "wheel": "NDS/wheel/B4B41BD8.png"
  },
+ "B4B5CC20": {
+  "support-texture": "PokeMini/support-texture/B4B5CC20.png",
+  "wheel": "PokeMini/wheel/B4B5CC20.png"
+ },
  "B4BBBAB4": {
   "support-texture": "NES/support-texture/B4BBBAB4.png",
   "wheel": "NES/wheel/B4BBBAB4.png"
@@ -108686,6 +108809,10 @@
    "sure": false
   }
  },
+ "B9324F30": {
+  "support-texture": "PokeMini/support-texture/B9324F30.png",
+  "wheel": "PokeMini/wheel/B9324F30.png"
+ },
  "B933D0EE": {
   "support-texture": "SNES/support-texture/B933D0EE.png",
   "wheel": "SNES/wheel/B933D0EE.png"
@@ -109482,6 +109609,10 @@
  "BA4E9FD0": {
   "support-texture": "Genesis/support-texture/BA4E9FD0.png",
   "wheel": "Genesis/wheel/BA4E9FD0.png"
+ },
+ "BA504497": {
+  "support-texture": "PokeMini/support-texture/BA504497.png",
+  "wheel": "PokeMini/wheel/BA504497.png"
  },
  "BA511FB2": {
   "support-texture": "GBA/support-texture/BA511FB2.png",
@@ -111551,6 +111682,10 @@
    "sure": false
   }
  },
+ "BE22866A": {
+  "support-texture": "PokeMini/support-texture/BE22866A.png",
+  "wheel": "PokeMini/wheel/BE22866A.png"
+ },
  "BE298841": {
   "support-texture": "NDS/support-texture/BE298841.png",
   "wheel": "NDS/wheel/BE298841.png"
@@ -112745,6 +112880,10 @@
  "C0062448": {
   "support-texture": "NDS/support-texture/C0062448.png",
   "wheel": "NDS/wheel/C0062448.png"
+ },
+ "C009D501": {
+  "support-texture": "PokeMini/support-texture/C009D501.png",
+  "wheel": "PokeMini/wheel/C009D501.png"
  },
  "C00AD1DA": {
   "support-texture": "NDS/support-texture/C00AD1DA.png",
@@ -122504,6 +122643,10 @@
   "support-texture": "NES/support-texture/D09B4B28.png",
   "wheel": "NES/wheel/D09B4B28.png"
  },
+ "D09DB45C": {
+  "support-texture": "PokeMini/support-texture/D09DB45C.png",
+  "wheel": "PokeMini/wheel/D09DB45C.png"
+ },
  "D09F4DA8": {
   "support-texture": "N64/support-texture/D09F4DA8.png",
   "wheel": "N64/wheel/D09F4DA8.png"
@@ -125394,6 +125537,10 @@
   "support-texture": "NES/support-texture/D55E8A7D.png",
   "wheel": "NES/wheel/D55E8A7D.png"
  },
+ "D55FC4C8": {
+  "support-texture": "PokeMini/support-texture/D55FC4C8.png",
+  "wheel": "PokeMini/wheel/D55FC4C8.png"
+ },
  "D562233E": {
   "support-texture": "SNES/support-texture/D562233E.png",
   "wheel": "SNES/wheel/D562233E.png"
@@ -128267,6 +128414,10 @@
   "support-texture": "NES/support-texture/DA255148.png",
   "wheel": "NES/wheel/DA255148.png"
  },
+ "DA278854": {
+  "support-texture": "PokeMini/support-texture/DA278854.png",
+  "wheel": "PokeMini/wheel/DA278854.png"
+ },
  "DA27E798": {
   "support-texture": "GB/support-texture/DA27E798.png",
   "wheel": "GB/wheel/DA27E798.png",
@@ -130946,6 +131097,10 @@
  "DEC54835": {
   "support-texture": "NES/support-texture/DEC54835.png",
   "wheel": "NES/wheel/DEC54835.png"
+ },
+ "DEC65262": {
+  "support-texture": "PokeMini/support-texture/DEC65262.png",
+  "wheel": "PokeMini/wheel/DEC65262.png"
  },
  "DEC65970": {
   "support-texture": "NES/support-texture/DEC65970.png",
@@ -142173,6 +142328,10 @@
   "support-texture": "N64/support-texture/F155C465.png",
   "wheel": "N64/wheel/F155C465.png"
  },
+ "F15964AF": {
+  "support-texture": "PokeMini/support-texture/F15964AF.png",
+  "wheel": "PokeMini/wheel/F15964AF.png"
+ },
  "F159CA70": {
   "support-texture": "SNES/support-texture/F159CA70.png",
   "wheel": "SNES/wheel/F159CA70.png"
@@ -144334,6 +144493,10 @@
  "F516E7D9": {
   "support-texture": "Genesis/support-texture/F516E7D9.png",
   "wheel": "Genesis/wheel/F516E7D9.png"
+ },
+ "F5192440": {
+  "support-texture": "PokeMini/support-texture/F5192440.png",
+  "wheel": "PokeMini/wheel/F5192440.png"
  },
  "F519F4C3": {
   "support-texture": "GBC/support-texture/F519F4C3.png",
@@ -146564,6 +146727,10 @@
  "F8C72A24": {
   "support-texture": "SNES/support-texture/F8C72A24.png",
   "wheel": "SNES/wheel/F8C72A24.png"
+ },
+ "F8C842B5": {
+  "support-texture": "PokeMini/support-texture/F8C842B5.png",
+  "wheel": "PokeMini/wheel/F8C842B5.png"
  },
  "F8CE3CC3": {
   "support-texture": "SMS/support-texture/F8CE3CC3.png",
